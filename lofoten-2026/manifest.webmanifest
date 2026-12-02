@@ -1,0 +1,12 @@
+{
+  "name": "羅弗敦極光 15 日離線指南",
+  "short_name": "羅弗敦15日",
+  "description": "2026/12/11–12/25 行動版離線行程指南",
+  "lang": "zh-Hant-TW",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2f0e8",
+  "theme_color": "#102f36",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
