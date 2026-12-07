@@ -1,0 +1,395 @@
+{
+  "release": "2026-12-06-r6",
+  "cache": "lofoten-export-v13-20261206-r6",
+  "deploymentInventory": "release-inventory.json",
+  "generatedAt": "2026-12-06T00:00:00+08:00",
+  "navigationCards": 100,
+  "days": 15,
+  "lockedPalettes": {
+    "beijing": [
+      "#234E40",
+      "#75A78B",
+      "#EDE5D0",
+      "#A52D35"
+    ],
+    "sweden": [
+      "#005293",
+      "#EFC442",
+      "#F0F5FA"
+    ],
+    "norway": [
+      "#263F4B",
+      "#B08A50",
+      "#EFE5D2"
+    ],
+    "denmark": [
+      "#648BA8",
+      "#C47C88",
+      "#FFF3D9",
+      "#476B85"
+    ]
+  },
+  "photos": {
+    "cachedVerified": 17,
+    "status": "partial",
+    "assets": [
+      {
+        "days": [
+          2
+        ],
+        "subject": "Sergels torg, Stockholm",
+        "path": "assets/stockholm-candidate.jpg",
+        "sourceRecord": "assets/stockholm-candidate.source.json",
+        "creator": "Peter Haas",
+        "license": "CC BY-SA 3.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Sergels_torg-Stockholm-DSC_0115w.jpg",
+        "sha256": "5fdd4db9adfac6b72e12a4df8001d83d1612514c08632fd72904785d5609babc",
+        "visualInspection": "2026-12-05: illuminated glass obelisk, fountain and surrounding Sergels torg cityscape match the source and D2 place."
+      },
+      {
+        "days": [
+          6
+        ],
+        "subject": "Gammelstad church town",
+        "path": "assets/gammelstad-candidate.jpg",
+        "sourceRecord": "assets/gammelstad-candidate.source.json",
+        "creator": "Zairon",
+        "license": "CC BY-SA 4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Gammelstad_Gammelstad_06.JPG",
+        "sha256": "5fae328296c85b5b6caff499b5b285fd524e6e726053b0b855baf7cbcc2d3848",
+        "visualInspection": "2026-12-05: traditional red wooden church-town cottages and street match the Gammelstad source and D6 place."
+      },
+      {
+        "days": [
+          8
+        ],
+        "subject": "Svolvær harbour",
+        "path": "assets/svolvaer-candidate.jpg",
+        "sourceRecord": "assets/svolvaer-candidate.source.json",
+        "creator": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Svolv%C3%A6r,_Lofoten,_Noruega,_2019-09-05,_DD_101.jpg",
+        "sha256": "4ba81af55c1ec4a649cc5761ca5e165beb54c026bb0c3916debd4e375337ad04",
+        "visualInspection": "2026-12-05: Svolvær waterfront and the visible Galleri Lofotens Hus building match the source and D8 place; not treated as opening-hours evidence."
+      },
+      {
+        "days": [
+          9
+        ],
+        "subject": "Houses of Reine by Gravdalsbukta",
+        "path": "assets/reine-candidate.jpg",
+        "sourceRecord": "assets/reine-candidate.source.json",
+        "creator": "Simo Räsänen (Ximonic)",
+        "license": "CC BY-SA 4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Houses_of_Reine_by_Gravdalsbukta,_Moskenes,_Nordland,_Norway,_2022_June.jpg",
+        "sha256": "5678912ffd095c07749cc7d03706b9a6f4671e63a696277c9234b0dfb93e0915",
+        "visualInspection": "2026-12-05: Reine village, Gravdalsbukta harbour and mountains match the source and D9 place."
+      },
+      {
+        "days": [
+          10
+        ],
+        "subject": "Henningsvær harbour",
+        "path": "assets/henningsvaer-candidate.jpg",
+        "sourceRecord": "assets/henningsvaer-candidate.source.json",
+        "creator": "Bjørn Christian Tørrissen",
+        "license": "CC BY-SA 4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Henningsvaer-Lofoten-2020.jpg",
+        "sha256": "b61973fdf56e66f2a95945a773f234f9ba0d825c347d0c2bb86fd960e4f1b958",
+        "visualInspection": "2026-12-05: fishing boats, natural harbour, village buildings and mountains match the Henningsvær source and D10 place."
+      },
+      {
+        "days": [
+          11,
+          12
+        ],
+        "subject": "Tromsø Breivika harbour",
+        "path": "assets/tromso-candidate.jpg",
+        "sourceRecord": "assets/tromso-candidate.source.json",
+        "creator": "Lukas Beck",
+        "license": "CC BY 4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Troms%C3%B8_Hafen_lub_2025-07-19.jpg",
+        "sha256": "9dbb8339ba66d6d675397f143be840cf0de698e308a71c72d4f679a52fd2aa01",
+        "visualInspection": "2026-12-05: Sørøyfisk vessel at Breivika Bay matches the source and the D11–12 Tromsø locality; caption explicitly avoids claiming the city-centre harbour."
+      },
+      {
+        "days": [
+          13
+        ],
+        "subject": "Nyhavn, Copenhagen",
+        "path": "assets/nyhavn-candidate.jpg",
+        "sourceRecord": "assets/nyhavn-candidate.source.json",
+        "creator": "Moahim",
+        "license": "CC BY-SA 4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:2018_-_Nyhavn_on_sunset.jpg",
+        "sha256": "60d87371ce59ca36c6f0508a20ddb41f4e34e820df673a2118262ed6148c89ac",
+        "visualInspection": "2026-12-05: Nyhavn canal, historic coloured buildings and vessels match the source and D13 place."
+      },
+      {
+        "days": [
+          2
+        ],
+        "subject": "798 Art Zone entrance",
+        "path": "assets/beijing798-exterior.jpg",
+        "sourceRecord": "assets/beijing798-exterior.source.json",
+        "creator": "Cory M. Grenier",
+        "license": "CC BY-SA 2.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Beijing_798_Art_District.jpg",
+        "sha256": "18577573865b2abaa8458f1e80ec4e945e9a5ae201538bcca6fa42802731c6b4",
+        "visualInspection": "2026-12-06: 2009-10-17: red 798 entrance sign visually matches the Commons record and the D2 Beijing alternative."
+      },
+      {
+        "days": [
+          2
+        ],
+        "subject": "798 Art Zone gallery interior",
+        "path": "assets/beijing798-gallery.jpg",
+        "sourceRecord": "assets/beijing798-gallery.source.json",
+        "creator": "Khalid Albaih",
+        "license": "CC BY 2.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:798_Art_District_beijing_inside_of_a_gallery.jpg",
+        "sha256": "a5fcc3a163d0fd3963da895bc37b19b4a4d15bd05c473deb1e084be7ca5e87e5",
+        "visualInspection": "2026-12-06: 2010-07-09: gallery interior visually matches a gallery within 798; not attributed to a named venue."
+      },
+      {
+        "days": [
+          3
+        ],
+        "subject": "Stortorget, Gävle",
+        "path": "assets/gavle-stortorget.jpg",
+        "sourceRecord": "assets/gavle-stortorget.source.json",
+        "creator": "I99pema",
+        "license": "CC BY-SA 4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Stortorget,_G%C3%A4vle_02.jpg",
+        "sha256": "580b7f9244133ad063974310ccbc71d29d538b19a44cf9fe27007e4d6247b346",
+        "visualInspection": "2026-12-06: 2021-06-05: square and central monument visually match the exact D3 Stortorget source."
+      },
+      {
+        "days": [
+          5
+        ],
+        "subject": "Sara Kulturhus, Skellefteå",
+        "path": "assets/sara-kulturhus.jpg",
+        "sourceRecord": "assets/sara-kulturhus.source.json",
+        "creator": "Papmeister",
+        "license": "CC BY-SA 4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Sara_Kulturhus.jpg",
+        "sha256": "fcfa76c870e7aa473a3b7a988543ffb483c50e6dc97ba5b112530fcf1085745a",
+        "visualInspection": "2026-12-06: 2022-02-18: illuminated timber tower and frontage visually match exact D5 Sara Kulturhus."
+      },
+      {
+        "days": [
+          7
+        ],
+        "subject": "Abisko National Park near Torneträsk",
+        "path": "assets/abisko-aurora.jpg",
+        "sourceRecord": "assets/abisko-aurora.source.json",
+        "creator": "Pavel.shyshkouski",
+        "license": "CC BY-SA 4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Aurora_in_Abisko_near_Tornetr%C3%A4sk.jpg",
+        "sha256": "2183f168134cdf955612fdd8ef17b7e6bd287aef7a293863390d9a3586d67275",
+        "visualInspection": "2026-12-06: 2018-03-09: snowy Abisko landscape and aurora match source; caption does not promise aurora."
+      },
+      {
+        "days": [
+          8
+        ],
+        "subject": "Lofotr Viking Museum longhouse",
+        "path": "assets/lofotr-exterior.jpg",
+        "sourceRecord": "assets/lofotr-exterior.source.json",
+        "creator": "Brage.aronsen",
+        "license": "CC BY-SA 4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Lofotr_viking_museum_lofoten_foto_brage_aronsen.jpg",
+        "sha256": "0f0a60822fe2bdb168cc572257b60a71e106243bff27f64e7ff173e5b355abdf",
+        "visualInspection": "2026-12-06: 2010-05-02: longhouse exterior visually matches exact D8 museum."
+      },
+      {
+        "days": [
+          8
+        ],
+        "subject": "Lofotr Viking Museum footwear display",
+        "path": "assets/lofotr-footwear.jpg",
+        "sourceRecord": "assets/lofotr-footwear.source.json",
+        "creator": "Justin Hall",
+        "license": "CC BY 2.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Viking-era_footwear_-_Lofotr_Viking_Museum.jpg",
+        "sha256": "6ee65d8a8861ea59fabba54c641e792c623459da7884f05f6be6a1bdeb708ce3",
+        "visualInspection": "2026-12-06: 2013-07-11: footwear display visually matches exact D8 museum; not claimed current."
+      },
+      {
+        "days": [
+          9
+        ],
+        "subject": "Å fishing village",
+        "path": "assets/a-fishing-village.jpg",
+        "sourceRecord": "assets/a-fishing-village.source.json",
+        "creator": "Lukas Beck",
+        "license": "CC BY 4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:%C3%85_Tindstinden_lub_2025-07-22.jpg",
+        "sha256": "bcb8d61c766c2b8b22e43e5ba0c7ae8539814817a5e5bb4029de6e311d940454",
+        "visualInspection": "2026-12-06: 2025-07-22: red rorbuer, harbour and Tindstinden visually match exact D9 Å."
+      },
+      {
+        "days": [
+          11
+        ],
+        "subject": "Arctic Cathedral and Tromsø Bridge",
+        "path": "assets/arctic-cathedral.jpg",
+        "sourceRecord": "assets/arctic-cathedral.source.json",
+        "creator": "Antony Stanley",
+        "license": "CC BY-SA 2.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Arctic_Cathedral,_Tromso.jpg",
+        "sha256": "19fd5049887d03ca11fa111310fe2116798bbdc605d7d2de6daee75b92d6fb46",
+        "visualInspection": "2026-12-06: 2014-07-16: distant triangular cathedral and bridge visually match exact D11 subjects."
+      },
+      {
+        "days": [
+          14
+        ],
+        "subject": "Miaoying Temple White Stupa",
+        "path": "assets/baitasi.jpg",
+        "sourceRecord": "assets/baitasi.source.json",
+        "creator": "BabelStone",
+        "license": "CC BY-SA 3.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Beijing_Baitasi_(2017)_A.jpg",
+        "sha256": "f00701df9ae57bb072de1b2eb8a07a6e666e1653581eac2470c05d0507631f98",
+        "visualInspection": "2026-12-06: 2017-09-19: white stupa visually matches exact D14 optional Miaoying Temple/Baitasi stop."
+      }
+    ],
+    "excluded": [
+      {
+        "path": "assets/narvik-candidate.jpg",
+        "sourceRecord": "assets/narvik-candidate.source.json",
+        "declaredSubject": "Scandic Hotel, Narvik",
+        "reason": "The itinerary names Narvik but does not identify Scandic Narvik as the hotel or a visit; excluded rather than mislabelled as generic Narvik evidence."
+      },
+      {
+        "path": "photo-acquisition-dec06/Abisko national park-1.jpg",
+        "declaredSubject": "Euphydryas iduna specimen from Abisko",
+        "reason": "Butterfly specimen, not an itinerary-place view."
+      },
+      {
+        "path": "photo-acquisition-dec06/Kiruna church-0.jpg",
+        "declaredSubject": "Kiruna Church exterior",
+        "reason": "Kiruna Church is not named in the itinerary."
+      },
+      {
+        "path": "photo-acquisition-dec06/Kiruna church-1.jpg",
+        "declaredSubject": "Kiruna Church interior ceiling",
+        "reason": "Kiruna Church is not named in the itinerary."
+      },
+      {
+        "path": "photo-acquisition-dec06/Sundsvall Stenstan-0.jpg",
+        "declaredSubject": "Central Sundsvall panorama",
+        "reason": "Broad city panorama does not establish exact Stenstan subject."
+      },
+      {
+        "path": "photo-acquisition-dec06/Sundsvall Stenstan-1.jpg",
+        "declaredSubject": "Sundsvall aerial view",
+        "reason": "Broad aerial view does not establish exact Stenstan subject."
+      },
+      {
+        "path": "photo-acquisition-dec06/Umeå Västerbottens museum-0.jpg",
+        "declaredSubject": "Västerbottens medical-history museum building",
+        "reason": "Different museum from itinerary Västerbottens museum."
+      },
+      {
+        "path": "photo-acquisition-dec06/Umeå Västerbottens museum-1.jpg",
+        "declaredSubject": "Västerbottens medical-history museum entrance",
+        "reason": "Different museum from itinerary Västerbottens museum."
+      },
+      {
+        "path": "photo-acquisition-dec06/Å Lofoten fishing village-1.jpg",
+        "declaredSubject": "Interior of fishing-village museum house in Å",
+        "reason": "Itinerary names Å but not this museum interior; stronger exact village exterior accepted."
+      },
+      {
+        "path": "photo-acquisition-dec06/Gävle Stortorget-0.jpg",
+        "declaredSubject": "Stortorget fountain detail",
+        "reason": "Exact match but near-duplicate; broader Stortorget view selected."
+      },
+      {
+        "path": "photo-acquisition-dec06/Skellefteå Sara kulturhus-1.jpg",
+        "declaredSubject": "Sara Kulturhus during construction",
+        "reason": "Exact building but construction-era view is less representative than accepted winter exterior."
+      },
+      {
+        "path": "photo-acquisition-dec06/beijing798.jpg",
+        "declaredSubject": "798 Art Zone entrance",
+        "reason": "Byte-identical duplicate of accepted Beijing 798 art district-0.jpg; not cached twice."
+      }
+    ],
+    "qualification": "17 images document exact itinerary localities or named venues only. Beijing D2 and D14 images are alternatives, not promises that those options will be selected. Images are not evidence of December weather, aurora visibility, a restaurant branch, a dish, opening hours, current exhibitions, or itinerary feasibility."
+  },
+  "maps": {
+    "geographicOfflineMaps": 3,
+    "coveredDays": [
+      2,
+      11,
+      12,
+      13
+    ],
+    "pointSources": 10,
+    "textRelationshipGuides": [
+      2,
+      14
+    ],
+    "status": "partial",
+    "dataFile": "map-data.js",
+    "officialMapCandidate": "https://www.visittromso.no/media/1031",
+    "acquisitionManifest": "external-acquisition-manifest.json",
+    "qualification": "Stockholm, Tromsø and Copenhagen are offline coordinate maps plotted from ten individually linked Wikidata coordinate records, with north and geographic bounds. They have no street basemap and are not walking directions. The Stockholm station point is Stockholm City station in the central interchange area, not an assertion about a specific Central Station entrance. The official Tromsø 2024 map was verified but could not be transferred because workspace DNS and browser acquisition were unavailable; it is not claimed as cached."
+  },
+  "dailyDining": {
+    "supportedDays": [
+      3,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+    ],
+    "missingDays": [
+      1,
+      2,
+      6,
+      9,
+      14,
+      15
+    ],
+    "pricedDishes": 9,
+    "status": "incomplete",
+    "qualification": "Supported means a named official menu URL and priced dish only; it does not establish exact dish photo, booking, current opening, free time, or itinerary feasibility. D4 Orangeriet's lunch dish changes weekly; D5 Mandel is a dated 2026 Christmas menu; D7 Fjällköket requires schedule and booking checks. McDonald's branch pricing remains withheld because official terms say each restaurant sets its own prices."
+  },
+  "offline": {
+    "requiredFiles": 65,
+    "checks": [
+      "cache entry exists",
+      "response is successful",
+      "response body is non-empty"
+    ],
+    "pdfIncluded": true,
+    "licensedPhotoAndSourceRecordIncluded": true,
+    "lineInAppBrowserGuaranteed": false
+  },
+  "pdf": {
+    "path": "lofoten-15-day-mobile-guide.pdf",
+    "pages": 17,
+    "clickableLinks": 17,
+    "sha256": "6727837417969ad3702fbd3ef2499e7c2109c8f05ba132bcae1d93a99a0f6514",
+    "visualInspectionRequired": false,
+    "visualInspection": "2026-12-06 r6 contact sheet plus full-size D2, D8 and D11 pages inspected: all 17 accepted photos and captions are present; no visible clipping, overlap, broken glyphs, blank required page or missing footer."
+  },
+  "realDeviceTests": {
+    "claimed": false,
+    "remaining": [
+      "iPhone Safari download-all",
+      "airplane-mode open every day and image",
+      "restart and Add to Home Screen reopen",
+      "LINE handoff behavior"
+    ]
+  }
+}

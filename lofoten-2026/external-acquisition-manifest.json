@@ -1,0 +1,62 @@
+{
+  "generatedAt": "2026-12-05T15:00:00+08:00",
+  "reason": "One locally supplied, licensed Reine photo is complete and integrated. The remaining source-backed binaries below still require external acquisition or rights evidence and are not claimed as cached. The prior sandbox DNS failure is retained as historical evidence; the user reports remote-host curl works outside the sandbox.",
+  "completed": [
+    {
+      "kind": "licensed-destination-photo",
+      "days": [9],
+      "subject": "Houses of Reine by Gravdalsbukta",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Houses_of_Reine_by_Gravdalsbukta,_Moskenes,_Nordland,_Norway,_2022_June.jpg",
+      "destination": "assets/reine-candidate.jpg",
+      "sourceRecord": "assets/reine-candidate.source.json",
+      "credit": "Simo Räsänen (Ximonic)",
+      "license": "CC BY-SA 4.0",
+      "sha256": "5678912ffd095c07749cc7d03706b9a6f4671e63a696277c9234b0dfb93e0915",
+      "verified": ["JPEG signature", "960x640 dimensions", "non-empty file", "source metadata retained", "visual subject inspection", "web and PDF attribution", "offline cache inclusion"]
+    }
+  ],
+  "blockedHosts": [
+    {
+      "host": "www.visittromso.no",
+      "evidence": "curl --fail --location --max-time 25 https://www.visittromso.no/media/1031 -> curl: (6) Could not resolve host: www.visittromso.no"
+    }
+  ],
+  "transfers": [
+    {
+      "priority": 1,
+      "kind": "official-map-pdf",
+      "days": [11, 12],
+      "subject": "Tromsø city centre map and visitor information",
+      "sourcePage": "https://www.visittromso.no/media/1031",
+      "destination": "assets/tromso-official-city-map-2024.pdf",
+      "publisher": "Visit Tromsø-Region AS",
+      "sourceDate": "2024-05",
+      "expectedChecks": ["PDF signature", "non-empty file", "publisher text Visit Tromsø-Region AS", "map credit Alice Map Design", "visual inspection of map page"],
+      "integrationAfterTransfer": ["add exact file to service-worker REQUIRED", "link only on days 11 and 12", "re-run verify.mjs", "regenerate PDF and SHA-256"]
+    },
+    {
+      "priority": 2,
+      "kind": "official-tourism-photo",
+      "days": [6],
+      "subject": "Gammelstad Church Town in winter",
+      "sourcePage": "https://visitsweden.com/where-to-go/northern-sweden/arctic-sweden/gammelstad-church-village-lulea/",
+      "binaryUrl": "https://s3-eu-north-1.amazonaws.com/py3.visitsweden.com/original_images/12236_GammelstadKyrkby_fotoPeterRosen_LapplandMedia_2K_FrikpVisitSweden_CM.jpg",
+      "destination": "assets/gammelstad-winter-peter-rosen.jpg",
+      "credit": "Peter Rosén/Lappland Media AB",
+      "rightsGate": "Do not integrate until the Image Bank Sweden terms for this exact asset are retained with the transfer and permit this use.",
+      "expectedChecks": ["JPEG signature", "exact subject visual inspection", "credit retained", "rights record retained"]
+    },
+    {
+      "priority": 3,
+      "kind": "official-tourism-photo",
+      "days": [13],
+      "subject": "Nyhavn",
+      "sourcePage": "https://www.visitcopenhagen.com/copenhagen/planning/nyhavn-gdk474735",
+      "binaryUrl": "https://files.guidedanmark.org/files/382/164757_Nyhavn_Jacob-Schjrring-og-Simon-Lau.jpg",
+      "destination": "assets/nyhavn-jacob-schjoerring-simon-lau.jpg",
+      "credit": "Jacob Schjørring & Simon Lau",
+      "rightsGate": "Do not integrate until reuse permission for this exact asset is transferred in writing.",
+      "expectedChecks": ["JPEG signature", "exact subject visual inspection", "credit retained", "rights record retained"]
+    }
+  ]
+}
