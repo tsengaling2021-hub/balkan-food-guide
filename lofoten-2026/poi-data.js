@@ -69,3 +69,7 @@ window.LOFOTEN_DINING_EVIDENCE = Array.from({length:15},(_,i)=>({
     i+1===9?'行程只寫螃蟹活動含晚餐；餐廳、菜單、價格與蟹種均無證據。':
     '現有專案來源沒有本日可驗證的餐廳＋菜單＋價格組合。'
 }));
+window.LOFOTEN_POIS=window.LOFOTEN_POIS.filter(p=>!(p.day===2&&p.city.includes('北京'))).concat([
+ {day:2,type:'attraction',name:'故宫午门外 / Meridian Gate exterior',city:'北京 Beijing',note:'拍城牆、午門與筒子河外圍；是否可停留依當日安檢與管制。'},
+ {day:2,type:'attraction',name:'故宫西北角楼外 / Forbidden City northwest corner tower exterior',city:'北京 Beijing',note:'外圍拍照點；不安排入宮，預留叫車返回飯店時間。'}
+]);

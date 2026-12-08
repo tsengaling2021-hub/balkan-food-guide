@@ -1,0 +1,351 @@
+{
+  "release": "2026-12-08-next-staging",
+  "cache": "lofoten-next-v16-20261208",
+  "canonicalUrl": "https://tsengaling2021-hub.github.io/balkan-food-guide/lofoten-2026/",
+  "generatedAt": "2026-12-08T07:41:04.699Z",
+  "deploymentRoot": "lofoten-2026/",
+  "fileCount": 67,
+  "files": [
+    {
+      "path": "app.js",
+      "bytes": 28805,
+      "sha256": "7c07c6d08a9182858e9d33bbec73a2f88e922e4efebef68c37bccf2a539ad430"
+    },
+    {
+      "path": "assets/a-fishing-village.jpg",
+      "bytes": 181062,
+      "sha256": "bcb8d61c766c2b8b22e43e5ba0c7ae8539814817a5e5bb4029de6e311d940454"
+    },
+    {
+      "path": "assets/a-fishing-village.source.json",
+      "bytes": 3731,
+      "sha256": "ccaf7f8106faaa5c6719431c2111ab82d9e65f6b86f9d21472739b195a1474a7"
+    },
+    {
+      "path": "assets/abisko-aurora.jpg",
+      "bytes": 89936,
+      "sha256": "2183f168134cdf955612fdd8ef17b7e6bd287aef7a293863390d9a3586d67275"
+    },
+    {
+      "path": "assets/abisko-aurora.source.json",
+      "bytes": 4092,
+      "sha256": "ade5aaeca6e16b71af891887946dc27c8ae33d489b70e3bea85ddbfe18c00d09"
+    },
+    {
+      "path": "assets/arctic-cathedral.jpg",
+      "bytes": 77929,
+      "sha256": "19fd5049887d03ca11fa111310fe2116798bbdc605d7d2de6daee75b92d6fb46"
+    },
+    {
+      "path": "assets/arctic-cathedral.source.json",
+      "bytes": 3451,
+      "sha256": "f81c7fd5246178feeab70720d73d90ee67de546225105c9a6db40fb442876b11"
+    },
+    {
+      "path": "assets/baitasi.jpg",
+      "bytes": 134155,
+      "sha256": "f00701df9ae57bb072de1b2eb8a07a6e666e1653581eac2470c05d0507631f98"
+    },
+    {
+      "path": "assets/baitasi.source.json",
+      "bytes": 3146,
+      "sha256": "6aecb44aa07154931fcec6d77e225511918712584c5241418c21cf6e1881db8c"
+    },
+    {
+      "path": "assets/gammelstad-candidate.jpg",
+      "bytes": 150683,
+      "sha256": "5fae328296c85b5b6caff499b5b285fd524e6e726053b0b855baf7cbcc2d3848"
+    },
+    {
+      "path": "assets/gammelstad-candidate.source.json",
+      "bytes": 3050,
+      "sha256": "e1fbaf88f47f1304f65773029d9ea9d3d46f6969680eaa9eae3272b2c0ca384b"
+    },
+    {
+      "path": "assets/gavle-stortorget.jpg",
+      "bytes": 163728,
+      "sha256": "580b7f9244133ad063974310ccbc71d29d538b19a44cf9fe27007e4d6247b346"
+    },
+    {
+      "path": "assets/gavle-stortorget.source.json",
+      "bytes": 3314,
+      "sha256": "94735cf7abde0e9e00ce8cb7e195070e12def6e203cb04cbafd6847a8c6bb1b3"
+    },
+    {
+      "path": "assets/henningsvaer-candidate.jpg",
+      "bytes": 190923,
+      "sha256": "b61973fdf56e66f2a95945a773f234f9ba0d825c347d0c2bb86fd960e4f1b958"
+    },
+    {
+      "path": "assets/henningsvaer-candidate.source.json",
+      "bytes": 3478,
+      "sha256": "0723d5b40f5f1e92c2aefc95c643fd86612c3ac52b71965c09e66c86bee72680"
+    },
+    {
+      "path": "assets/lofotr-exterior.jpg",
+      "bytes": 209814,
+      "sha256": "0f0a60822fe2bdb168cc572257b60a71e106243bff27f64e7ff173e5b355abdf"
+    },
+    {
+      "path": "assets/lofotr-exterior.source.json",
+      "bytes": 3276,
+      "sha256": "9bc0148604c974ffb6b817baded8da1b40ee58d9a7d3a16abb27f71365140fd3"
+    },
+    {
+      "path": "assets/lofotr-footwear.jpg",
+      "bytes": 173596,
+      "sha256": "6ee65d8a8861ea59fabba54c641e792c623459da7884f05f6be6a1bdeb708ce3"
+    },
+    {
+      "path": "assets/lofotr-footwear.source.json",
+      "bytes": 3485,
+      "sha256": "a0d2de218d679d6a0b09bd5ab986ab3cafd165fd7009590d4f2a3914801f8480"
+    },
+    {
+      "path": "assets/nyhavn-candidate.jpg",
+      "bytes": 165057,
+      "sha256": "60d87371ce59ca36c6f0508a20ddb41f4e34e820df673a2118262ed6148c89ac"
+    },
+    {
+      "path": "assets/nyhavn-candidate.source.json",
+      "bytes": 4329,
+      "sha256": "91d4fe927002f456a959f2b335e0fb8d8ff268cda6cf826238dd730150c85f6e"
+    },
+    {
+      "path": "assets/reine-candidate.jpg",
+      "bytes": 233802,
+      "sha256": "5678912ffd095c07749cc7d03706b9a6f4671e63a696277c9234b0dfb93e0915"
+    },
+    {
+      "path": "assets/reine-candidate.source.json",
+      "bytes": 4343,
+      "sha256": "e2b9fc4481f1a2842ba712cf853510970289f6c5b0f2cea95016ec7447b49ee4"
+    },
+    {
+      "path": "assets/sara-kulturhus.jpg",
+      "bytes": 425435,
+      "sha256": "fcfa76c870e7aa473a3b7a988543ffb483c50e6dc97ba5b112530fcf1085745a"
+    },
+    {
+      "path": "assets/sara-kulturhus.source.json",
+      "bytes": 3252,
+      "sha256": "ab60d380d5ab76b15bf640b25785bb71c2786b7e2c17c703dba4a7382fbc5dca"
+    },
+    {
+      "path": "assets/stockholm-candidate.jpg",
+      "bytes": 136996,
+      "sha256": "5fdd4db9adfac6b72e12a4df8001d83d1612514c08632fd72904785d5609babc"
+    },
+    {
+      "path": "assets/stockholm-candidate.source.json",
+      "bytes": 3934,
+      "sha256": "8988cad5f56942a84c26b634b881480480134eac617fbd389e1a5b6256001e95"
+    },
+    {
+      "path": "assets/svolvaer-candidate.jpg",
+      "bytes": 74855,
+      "sha256": "4ba81af55c1ec4a649cc5761ca5e165beb54c026bb0c3916debd4e375337ad04"
+    },
+    {
+      "path": "assets/svolvaer-candidate.source.json",
+      "bytes": 3688,
+      "sha256": "024dddd8adeaa45173fcaef9f77a49b98e8937546e63dbc8f8bb47f0b1485b56"
+    },
+    {
+      "path": "assets/tromso-candidate.jpg",
+      "bytes": 142506,
+      "sha256": "9dbb8339ba66d6d675397f143be840cf0de698e308a71c72d4f679a52fd2aa01"
+    },
+    {
+      "path": "assets/tromso-candidate.source.json",
+      "bytes": 3717,
+      "sha256": "d2c2d221186f9e82fe71e37e0fe88be01b3a7aa546334d89b2fc59b1123f149f"
+    },
+    {
+      "path": "currency.js",
+      "bytes": 1351,
+      "sha256": "cbbf97a9b14d97e8767ffcf3340472eb382de45686e79aff38587bd847bd4d3f"
+    },
+    {
+      "path": "data.js",
+      "bytes": 10065,
+      "sha256": "b3fbc5753f0cf7f09953288d26bbd2cf8baf654918e0756a37406ceacc25c81a"
+    },
+    {
+      "path": "day-1.html",
+      "bytes": 1887,
+      "sha256": "b3515dda3644688585e7164e840c3f13ade3a6ba3430558e83ac91a68f189dc9"
+    },
+    {
+      "path": "day-10.html",
+      "bytes": 1887,
+      "sha256": "b3515dda3644688585e7164e840c3f13ade3a6ba3430558e83ac91a68f189dc9"
+    },
+    {
+      "path": "day-11.html",
+      "bytes": 1887,
+      "sha256": "b3515dda3644688585e7164e840c3f13ade3a6ba3430558e83ac91a68f189dc9"
+    },
+    {
+      "path": "day-12.html",
+      "bytes": 1887,
+      "sha256": "b3515dda3644688585e7164e840c3f13ade3a6ba3430558e83ac91a68f189dc9"
+    },
+    {
+      "path": "day-13.html",
+      "bytes": 1887,
+      "sha256": "b3515dda3644688585e7164e840c3f13ade3a6ba3430558e83ac91a68f189dc9"
+    },
+    {
+      "path": "day-14.html",
+      "bytes": 1887,
+      "sha256": "b3515dda3644688585e7164e840c3f13ade3a6ba3430558e83ac91a68f189dc9"
+    },
+    {
+      "path": "day-15.html",
+      "bytes": 1887,
+      "sha256": "b3515dda3644688585e7164e840c3f13ade3a6ba3430558e83ac91a68f189dc9"
+    },
+    {
+      "path": "day-2.html",
+      "bytes": 1887,
+      "sha256": "b3515dda3644688585e7164e840c3f13ade3a6ba3430558e83ac91a68f189dc9"
+    },
+    {
+      "path": "day-3.html",
+      "bytes": 1887,
+      "sha256": "b3515dda3644688585e7164e840c3f13ade3a6ba3430558e83ac91a68f189dc9"
+    },
+    {
+      "path": "day-4.html",
+      "bytes": 1887,
+      "sha256": "b3515dda3644688585e7164e840c3f13ade3a6ba3430558e83ac91a68f189dc9"
+    },
+    {
+      "path": "day-5.html",
+      "bytes": 1887,
+      "sha256": "b3515dda3644688585e7164e840c3f13ade3a6ba3430558e83ac91a68f189dc9"
+    },
+    {
+      "path": "day-6.html",
+      "bytes": 1887,
+      "sha256": "b3515dda3644688585e7164e840c3f13ade3a6ba3430558e83ac91a68f189dc9"
+    },
+    {
+      "path": "day-7.html",
+      "bytes": 1887,
+      "sha256": "b3515dda3644688585e7164e840c3f13ade3a6ba3430558e83ac91a68f189dc9"
+    },
+    {
+      "path": "day-8.html",
+      "bytes": 1887,
+      "sha256": "b3515dda3644688585e7164e840c3f13ade3a6ba3430558e83ac91a68f189dc9"
+    },
+    {
+      "path": "day-9.html",
+      "bytes": 1887,
+      "sha256": "b3515dda3644688585e7164e840c3f13ade3a6ba3430558e83ac91a68f189dc9"
+    },
+    {
+      "path": "external-acquisition-manifest.json",
+      "bytes": 3578,
+      "sha256": "a2e2c6b2457783c43dde0817dfd1499d0c70893a285e242b31e62333c9454f6d"
+    },
+    {
+      "path": "features.css",
+      "bytes": 5666,
+      "sha256": "ab170913562791bc900321af8867d1849274fecbbca192d026bc37cbd901d29e"
+    },
+    {
+      "path": "icon.svg",
+      "bytes": 481,
+      "sha256": "f530d3610a839b0eb541725594a24d9f9de580467e332cfbacf22ba2eee45a2c"
+    },
+    {
+      "path": "index.html",
+      "bytes": 1887,
+      "sha256": "b3515dda3644688585e7164e840c3f13ade3a6ba3430558e83ac91a68f189dc9"
+    },
+    {
+      "path": "lofoten-15-day-mobile-guide.pdf",
+      "bytes": 3536899,
+      "sha256": "f5af2b09248b07c852676c2d01b0dd5b186814d61662d6c63a8b2c1b1808e3d6"
+    },
+    {
+      "path": "manifest.webmanifest",
+      "bytes": 420,
+      "sha256": "a4d10808579dd19e97e0870aaa1077dd3569df48101e9365b1c0bd0a99c7643c"
+    },
+    {
+      "path": "map-data.js",
+      "bytes": 2542,
+      "sha256": "6671e595073ec8748ca20352bdd474e3ba920f472fa262e5c5f78b0a7d274824"
+    },
+    {
+      "path": "nordic-cafe-playlist.html",
+      "bytes": 6366,
+      "sha256": "8db15921efff0bc03251c001117eb1d334f1b62e1215407215e37bd72c0ff0f3"
+    },
+    {
+      "path": "offline.html",
+      "bytes": 1125,
+      "sha256": "a24d0ca508675c31fdfec237103c9d0dca3202f171610ae69c07a1836853f7bf"
+    },
+    {
+      "path": "photo.css",
+      "bytes": 380,
+      "sha256": "2188602f758a90039426819fef9e62ce9439cec81b21e4dc6ce2a43b0cf3ec00"
+    },
+    {
+      "path": "poi-data.js",
+      "bytes": 13576,
+      "sha256": "ef37ac887f6f7f86b28bb599da342d766d4117309c012a106e75952868130fec"
+    },
+    {
+      "path": "reality-archive.js",
+      "bytes": 1694,
+      "sha256": "37a52730ecde8af07324f5b62d0654000227e77dfcfe7b2ad68ad9de1e346d13"
+    },
+    {
+      "path": "release-manifest.json",
+      "bytes": 17137,
+      "sha256": "c058fb54afa81601a09a410880b87b0a5ea0e7276e7c1bd944836cfcddffba33"
+    },
+    {
+      "path": "styles.css",
+      "bytes": 5141,
+      "sha256": "d193ac575464cf58aa7f2c5ea69bec6169c6d4950c3545beb14ef00bb7042e1a"
+    },
+    {
+      "path": "sw.js",
+      "bytes": 3024,
+      "sha256": "e8094acdba50a8de10e919d31e8fd777ce878a5eafea0cc6c68fe9406a6d882a"
+    },
+    {
+      "path": "validation-data.js",
+      "bytes": 525,
+      "sha256": "620901b4b94b94b88bb7bfe6661c8d451bb894647d9c79ab52dade0286cbc79e"
+    },
+    {
+      "path": "weather-data.js",
+      "bytes": 8812,
+      "sha256": "9b61ce7fcfc00cc4242e661cb81dd511f563ae94a030901d9d96a5601162cf74"
+    },
+    {
+      "path": "weather.html",
+      "bytes": 1129,
+      "sha256": "1cd2d4cd04926f33d8c5b59c43bf4fb753c1b46c9563e94f66c4b862f6a926ba"
+    },
+    {
+      "path": "weather.js",
+      "bytes": 4210,
+      "sha256": "e8143ceff46affcb6331236e6c20510033768d3e712692931e80241363621afc"
+    }
+  ],
+  "notes": [
+    "Deploy all listed files in one commit; do not deploy a partial set.",
+    "release-inventory.json and all development/test/generator scripts are verification records and are not publish files.",
+    "The service-worker cache has 66 physical URL files plus the directory navigation alias; this inventory adds sw.js itself.",
+    "Excluded from publish: *.test.mjs, verify*.mjs, generate_mobile_pdf.py, add_pdf_links.swift, and unused Beijing 798/Narvik candidate assets."
+  ]
+}

@@ -1,9 +1,9 @@
 {
-  "release": "2026-12-06-r6",
-  "cache": "lofoten-export-v13-20261206-r6",
+  "release": "2026-12-08-next-staging",
+  "cache": "lofoten-next-v16-20261208",
   "deploymentInventory": "release-inventory.json",
-  "generatedAt": "2026-12-06T00:00:00+08:00",
-  "navigationCards": 100,
+  "generatedAt": "2026-12-08T12:00:00+08:00",
+  "navigationCards": 93,
   "days": 15,
   "lockedPalettes": {
     "beijing": [
@@ -30,7 +30,7 @@
     ]
   },
   "photos": {
-    "cachedVerified": 17,
+    "cachedVerified": 15,
     "status": "partial",
     "assets": [
       {
@@ -124,32 +124,6 @@
         "sourcePage": "https://commons.wikimedia.org/wiki/File:2018_-_Nyhavn_on_sunset.jpg",
         "sha256": "60d87371ce59ca36c6f0508a20ddb41f4e34e820df673a2118262ed6148c89ac",
         "visualInspection": "2026-12-05: Nyhavn canal, historic coloured buildings and vessels match the source and D13 place."
-      },
-      {
-        "days": [
-          2
-        ],
-        "subject": "798 Art Zone entrance",
-        "path": "assets/beijing798-exterior.jpg",
-        "sourceRecord": "assets/beijing798-exterior.source.json",
-        "creator": "Cory M. Grenier",
-        "license": "CC BY-SA 2.0",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:Beijing_798_Art_District.jpg",
-        "sha256": "18577573865b2abaa8458f1e80ec4e945e9a5ae201538bcca6fa42802731c6b4",
-        "visualInspection": "2026-12-06: 2009-10-17: red 798 entrance sign visually matches the Commons record and the D2 Beijing alternative."
-      },
-      {
-        "days": [
-          2
-        ],
-        "subject": "798 Art Zone gallery interior",
-        "path": "assets/beijing798-gallery.jpg",
-        "sourceRecord": "assets/beijing798-gallery.source.json",
-        "creator": "Khalid Albaih",
-        "license": "CC BY 2.0",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:798_Art_District_beijing_inside_of_a_gallery.jpg",
-        "sha256": "a5fcc3a163d0fd3963da895bc37b19b4a4d15bd05c473deb1e084be7ca5e87e5",
-        "visualInspection": "2026-12-06: 2010-07-09: gallery interior visually matches a gallery within 798; not attributed to a named venue."
       },
       {
         "days": [
@@ -319,7 +293,7 @@
         "reason": "Byte-identical duplicate of accepted Beijing 798 art district-0.jpg; not cached twice."
       }
     ],
-    "qualification": "17 images document exact itinerary localities or named venues only. Beijing D2 and D14 images are alternatives, not promises that those options will be selected. Images are not evidence of December weather, aurora visibility, a restaurant branch, a dish, opening hours, current exhibitions, or itinerary feasibility."
+    "qualification": "15 cached images document exact itinerary localities or named venues. Beijing D2 uses no photo because no verified exterior image for the new Forbidden City exterior route is present; no substitute image is shown."
   },
   "maps": {
     "geographicOfflineMaps": 3,
@@ -365,7 +339,7 @@
     "qualification": "Supported means a named official menu URL and priced dish only; it does not establish exact dish photo, booking, current opening, free time, or itinerary feasibility. D4 Orangeriet's lunch dish changes weekly; D5 Mandel is a dated 2026 Christmas menu; D7 Fjällköket requires schedule and booking checks. McDonald's branch pricing remains withheld because official terms say each restaurant sets its own prices."
   },
   "offline": {
-    "requiredFiles": 65,
+    "requiredFiles": 66,
     "checks": [
       "cache entry exists",
       "response is successful",
@@ -390,6 +364,65 @@
       "airplane-mode open every day and image",
       "restart and Add to Home Screen reopen",
       "LINE handoff behavior"
+    ]
+  },
+  "m13": {
+    "nearby": "online Google Maps nearby search on every POI",
+    "appleMaps": true,
+    "googleMaps": true,
+    "offlineLimitation": "cached text and three coordinate diagrams only; no offline turn-by-turn routing or map tiles",
+    "googleMyMaps": "not implemented; no trip map was available to embed honestly"
+  },
+  "m15": {
+    "backstageFile": "validation-data.js",
+    "grades": {
+      "A": "official",
+      "B": "Google Maps",
+      "C": "Tripadvisor",
+      "D": "Blog"
+    },
+    "visibleGrades": false
+  },
+  "m16": {
+    "storageKey": "lofoten-reality-archive-v1",
+    "manualFields": [
+      "actual spending",
+      "steps",
+      "weather",
+      "waiting time",
+      "impression"
+    ],
+    "deviceSensors": false
+  },
+  "m17": {
+    "export": "lofoten-trip-archive.json",
+    "includes": [
+      "routes",
+      "hotels",
+      "restaurants",
+      "coordinate maps",
+      "budgets",
+      "reality records"
+    ]
+  },
+  "weather": {
+    "provider": "Open-Meteo Forecast API",
+    "snapshot": "weather-data.js",
+    "retrievedAt": "2026-12-08T01:44:28.342Z",
+    "status": "partial",
+    "liveFallback": "missing city-date records only"
+  },
+  "currency": {
+    "provider": "ExchangeRate-API",
+    "automatic": true,
+    "offlineCache": true,
+    "tests": [
+      "online",
+      "offline fallback",
+      "partial response",
+      "stale cache",
+      "invalid date",
+      "missing rate"
     ]
   }
 }
