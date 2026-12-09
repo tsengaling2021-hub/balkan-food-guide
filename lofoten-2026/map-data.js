@@ -1,4 +1,7 @@
 window.LOFOTEN_GEOGRAPHIC_MAPS={
+  beijingD2:{title:'北京故宮外圍離線地理座標圖',days:[2],bounds:[116.382,39.909,116.394,39.924],points:[
+    {label:'Wumen / Meridian Gate',zh:'午門',lat:39.912500,lon:116.391111,source:'https://www.wikidata.org/wiki/Q1140102'},
+    {label:'Forbidden City northwest corner tower',zh:'故宮西北角樓外拍攝點',lat:39.921528,lon:116.385528,source:'https://commons.wikimedia.org/wiki/File:Northwest_corner_of_the_Forbidden_City_20100411.jpg'}],officialContext:'兩點只標示來源座標與相對方位；不代表當日安檢入口、可步行路線、開放或交通狀態。兩點相距較遠，實際移動與 13:30 返回飯店限制須當日重算。',contextSource:'https://www.wikidata.org/wiki/Q1140102'},
   stockholm:{title:'Stockholm 市中心離線地理座標圖',days:[2],bounds:[18.056,59.329,18.070,59.335],points:[
     {label:'Stockholm City station',zh:'斯德哥爾摩城市車站（中央車站轉乘區）',lat:59.331111,lon:18.059439,source:'https://www.wikidata.org/wiki/Q7618001'},
     {label:'Drottninggatan',zh:'皇后街（街道定位點）',lat:59.331944,lon:18.063333,source:'https://www.wikidata.org/wiki/Q2066219'},

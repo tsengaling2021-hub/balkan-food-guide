@@ -1,0 +1,22 @@
+{
+  "title": "File:Northwest corner of the Forbidden City 20100411.jpg",
+  "imageinfo": {
+    "descriptionurl": "https://commons.wikimedia.org/wiki/File:Northwest_corner_of_the_Forbidden_City_20100411.jpg",
+    "extmetadata": {
+      "ImageDescription": { "value": "The northwest corner of the Forbidden City, Beijing, China." },
+      "DateTimeOriginal": { "value": "2010-04-11 10:19" },
+      "Artist": { "value": "Charlie fong" },
+      "LicenseShortName": { "value": "Public domain" },
+      "UsageTerms": { "value": "Public domain" },
+      "AttributionRequired": { "value": "false" },
+      "Copyrighted": { "value": "False" },
+      "GPSLatitude": { "value": "39.921528" },
+      "GPSLongitude": { "value": "116.385528" }
+    }
+  },
+  "acquisition": {
+    "localSource": "control/acquired-photos/beijing-corner.jpg",
+    "sha256": "e85bc02e4a107e2b981376f68c2ac8baa21e45c2408e65bbb4a5c28a01d6ead7",
+    "visualInspection": "2026-12-09: exterior panorama visibly shows the Forbidden City northwest corner tower, moat and perimeter wall; it matches the Commons description and D2 exterior stop."
+  }
+}

@@ -1,8 +1,16 @@
 {
-  "release": "2026-12-08-next-staging",
-  "cache": "lofoten-next-v16-20261208",
+  "release": "2026-12-09-final-gap-recovery",
+  "cache": "lofoten-next-v21-20261209",
   "deploymentInventory": "release-inventory.json",
-  "generatedAt": "2026-12-08T12:00:00+08:00",
+  "generatedAt": "2026-12-09T18:00:00+08:00",
+  "dailyWorkflows": {
+    "exactLabels": true,
+    "permissionNearby": "requests device geolocation only after category tap; falls back to the current day city when denied or unavailable",
+    "nearbyCategories": ["餐廳", "咖啡", "商店", "洗手間"],
+    "changedHotel": "traveler-confirmed name and coordinates persist per day; no automatic geocoding",
+    "routeRecovery": "uses only the ten sourced coordinates on covered days, excludes completed stops and proposes the next point in itinerary order",
+    "limitations": "straight-line distance is context only; live route, accessibility, opening hours and meeting-deadline feasibility are not calculated"
+  },
   "navigationCards": 93,
   "days": 15,
   "lockedPalettes": {
@@ -30,9 +38,22 @@
     ]
   },
   "photos": {
-    "cachedVerified": 15,
+    "cachedVerified": 16,
     "status": "partial",
     "assets": [
+      {
+        "days": [
+          2
+        ],
+        "subject": "Forbidden City northwest corner tower exterior",
+        "path": "assets/forbidden-city-northwest-corner.jpg",
+        "sourceRecord": "assets/forbidden-city-northwest-corner.source.json",
+        "creator": "Charlie fong",
+        "license": "Public domain",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Northwest_corner_of_the_Forbidden_City_20100411.jpg",
+        "sha256": "e85bc02e4a107e2b981376f68c2ac8baa21e45c2408e65bbb4a5c28a01d6ead7",
+        "visualInspection": "2026-12-09: exterior panorama visibly shows the Forbidden City northwest corner tower, moat and perimeter wall; it matches the Commons description and D2 exterior stop."
+      },
       {
         "days": [
           2
@@ -296,14 +317,14 @@
     "qualification": "15 cached images document exact itinerary localities or named venues. Beijing D2 uses no photo because no verified exterior image for the new Forbidden City exterior route is present; no substitute image is shown."
   },
   "maps": {
-    "geographicOfflineMaps": 3,
+    "geographicOfflineMaps": 4,
     "coveredDays": [
       2,
       11,
       12,
       13
     ],
-    "pointSources": 10,
+    "pointSources": 12,
     "textRelationshipGuides": [
       2,
       14
@@ -312,7 +333,7 @@
     "dataFile": "map-data.js",
     "officialMapCandidate": "https://www.visittromso.no/media/1031",
     "acquisitionManifest": "external-acquisition-manifest.json",
-    "qualification": "Stockholm, Tromsø and Copenhagen are offline coordinate maps plotted from ten individually linked Wikidata coordinate records, with north and geographic bounds. They have no street basemap and are not walking directions. The Stockholm station point is Stockholm City station in the central interchange area, not an assertion about a specific Central Station entrance. The official Tromsø 2024 map was verified but could not be transferred because workspace DNS and browser acquisition were unavailable; it is not claimed as cached."
+    "qualification": "Beijing D2, Stockholm, Tromsø and Copenhagen are offline coordinate maps plotted from twelve individually linked Wikidata or Wikimedia Commons coordinate records, with north and geographic bounds. They have no street basemap and are not walking directions. Beijing D2 includes only Meridian Gate and the northwest corner-tower camera location; it does not assert an entrance, street route, access, or opening. The Stockholm station point is Stockholm City station in the central interchange area, not an assertion about a specific Central Station entrance. The official Tromsø 2024 map was verified but could not be transferred because workspace DNS and browser acquisition were unavailable; it is not claimed as cached."
   },
   "dailyDining": {
     "supportedDays": [
@@ -339,7 +360,7 @@
     "qualification": "Supported means a named official menu URL and priced dish only; it does not establish exact dish photo, booking, current opening, free time, or itinerary feasibility. D4 Orangeriet's lunch dish changes weekly; D5 Mandel is a dated 2026 Christmas menu; D7 Fjällköket requires schedule and booking checks. McDonald's branch pricing remains withheld because official terms say each restaurant sets its own prices."
   },
   "offline": {
-    "requiredFiles": 66,
+    "requiredFiles": 67,
     "checks": [
       "cache entry exists",
       "response is successful",
