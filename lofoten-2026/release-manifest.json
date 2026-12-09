@@ -1,12 +1,17 @@
 {
   "release": "2026-12-09-norway-departure-scope",
-  "cache": "lofoten-next-v22-20261209",
+  "cache": "lofoten-next-v23-20261209",
   "deploymentInventory": "release-inventory.json",
   "generatedAt": "2026-12-09T18:00:00+08:00",
   "dailyWorkflows": {
     "exactLabels": true,
     "permissionNearby": "requests device geolocation only after category tap; falls back to the current day city when denied or unavailable",
-    "nearbyCategories": ["餐廳", "咖啡", "商店", "洗手間"],
+    "nearbyCategories": [
+      "餐廳",
+      "咖啡",
+      "商店",
+      "洗手間"
+    ],
     "changedHotel": "excluded from this departure edition",
     "routeRecovery": "excluded from this departure edition",
     "meetingNavigation": "excluded from this departure edition",
@@ -39,7 +44,7 @@
     ]
   },
   "photos": {
-    "cachedVerified": 16,
+    "cachedVerified": 17,
     "status": "partial",
     "assets": [
       {
@@ -250,6 +255,19 @@
         "sourcePage": "https://commons.wikimedia.org/wiki/File:Beijing_Baitasi_(2017)_A.jpg",
         "sha256": "f00701df9ae57bb072de1b2eb8a07a6e666e1653581eac2470c05d0507631f98",
         "visualInspection": "2026-12-06: 2017-09-19: white stupa visually matches exact D14 optional Miaoying Temple/Baitasi stop."
+      },
+      {
+        "days": [
+          4
+        ],
+        "subject": "Umeå Rådhusesplanaden / 于默奧市中心",
+        "path": "assets/umea-radhusesplanaden.jpg",
+        "sourceRecord": "assets/umea-radhusesplanaden.source.json",
+        "creator": "Vojtasekd",
+        "license": "CC BY 4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Ume%C3%A5,_R%C3%A5dhusesplanaden.jpg",
+        "sha256": "89dd3eeb17a3ecba15b85a8010c2a76e66837f56ebf39ada1ea07c32524ff56a",
+        "visualInspection": "Previously sourced Umeå city winter photograph; not Birsta City."
       }
     ],
     "excluded": [
@@ -315,7 +333,7 @@
         "reason": "Byte-identical duplicate of accepted Beijing 798 art district-0.jpg; not cached twice."
       }
     ],
-    "qualification": "15 cached images document exact itinerary localities or named venues. Beijing D2 uses no photo because no verified exterior image for the new Forbidden City exterior route is present; no substitute image is shown."
+    "qualification": "17 licensed photos; D1/D15 transport days exempt; individual venues remain partial."
   },
   "maps": {
     "geographicOfflineMaps": 4,
@@ -361,7 +379,7 @@
     "qualification": "Supported means a named official menu URL and priced dish only; it does not establish exact dish photo, booking, current opening, free time, or itinerary feasibility. D4 Orangeriet's lunch dish changes weekly; D5 Mandel is a dated 2026 Christmas menu; D7 Fjällköket requires schedule and booking checks. McDonald's branch pricing remains withheld because official terms say each restaurant sets its own prices."
   },
   "offline": {
-    "requiredFiles": 67,
+    "requiredFiles": 69,
     "checks": [
       "cache entry exists",
       "response is successful",
@@ -375,9 +393,9 @@
     "path": "lofoten-15-day-mobile-guide.pdf",
     "pages": 17,
     "clickableLinks": 17,
-    "sha256": "6727837417969ad3702fbd3ef2499e7c2109c8f05ba132bcae1d93a99a0f6514",
+    "sha256": "e19395c7108a1865d684624521fb99c1520d8deedded7d4930b06fe3094f7e53",
     "visualInspectionRequired": false,
-    "visualInspection": "2026-12-06 r6 contact sheet plus full-size D2, D8 and D11 pages inspected: all 17 accepted photos and captions are present; no visible clipping, overlap, broken glyphs, blank required page or missing footer."
+    "visualInspection": "2026-12-09 v23: 17-page contact sheet inspected; D4 city photo, D2 exterior and updated weather summaries visible. PDF is a condensed backup, not a complete replica of interactive cards."
   },
   "realDeviceTests": {
     "claimed": false,
@@ -430,7 +448,7 @@
   "weather": {
     "provider": "Open-Meteo Forecast API",
     "snapshot": "weather-data.js",
-    "retrievedAt": "2026-12-08T01:44:28.342Z",
+    "retrievedAt": "2026-12-09T14:19:31.311Z",
     "status": "partial",
     "liveFallback": "missing city-date records only"
   },

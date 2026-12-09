@@ -1,15 +1,15 @@
 {
   "release": "2026-12-09-norway-departure-scope",
-  "cache": "lofoten-next-v22-20261209",
+  "cache": "lofoten-next-v23-20261209",
   "canonicalUrl": "https://tsengaling2021-hub.github.io/balkan-food-guide/lofoten-2026/",
-  "generatedAt": "2026-12-09T13:03:57.288Z",
+  "generatedAt": "2026-12-09T15:42:22.550Z",
   "deploymentRoot": "lofoten-2026/",
-  "fileCount": 69,
+  "fileCount": 71,
   "files": [
     {
       "path": "app.js",
-      "bytes": 32451,
-      "sha256": "e0e86a9c42a7d3ffca8b6dce04b24ed4a167fab2296b62cdb27c3c4700e22129"
+      "bytes": 33649,
+      "sha256": "484fb232d5b3c470f91e240aaf5262d10aabe47f03b44140d1066a821c258300"
     },
     {
       "path": "assets/a-fishing-village.jpg",
@@ -172,14 +172,24 @@
       "sha256": "d2c2d221186f9e82fe71e37e0fe88be01b3a7aa546334d89b2fc59b1123f149f"
     },
     {
+      "path": "assets/umea-radhusesplanaden.jpg",
+      "bytes": 370624,
+      "sha256": "89dd3eeb17a3ecba15b85a8010c2a76e66837f56ebf39ada1ea07c32524ff56a"
+    },
+    {
+      "path": "assets/umea-radhusesplanaden.source.json",
+      "bytes": 597,
+      "sha256": "33899a392909d3ba40904463d8db033970dd662f4005d304726304f826c41f7f"
+    },
+    {
       "path": "currency.js",
       "bytes": 1351,
       "sha256": "cbbf97a9b14d97e8767ffcf3340472eb382de45686e79aff38587bd847bd4d3f"
     },
     {
       "path": "data.js",
-      "bytes": 10065,
-      "sha256": "b3fbc5753f0cf7f09953288d26bbd2cf8baf654918e0756a37406ceacc25c81a"
+      "bytes": 10140,
+      "sha256": "baf0980943e785b9b209dc94c27efbce747d7f6cf15bc64438f3c1f6b1f7d833"
     },
     {
       "path": "day-1.html",
@@ -278,8 +288,8 @@
     },
     {
       "path": "lofoten-15-day-mobile-guide.pdf",
-      "bytes": 3536899,
-      "sha256": "05a0bfca51d54c97a6e57fdd597e7468e4500ee7189452137b3992730d538520"
+      "bytes": 3727269,
+      "sha256": "e19395c7108a1865d684624521fb99c1520d8deedded7d4930b06fe3094f7e53"
     },
     {
       "path": "manifest.webmanifest",
@@ -308,8 +318,8 @@
     },
     {
       "path": "poi-data.js",
-      "bytes": 13576,
-      "sha256": "ef37ac887f6f7f86b28bb599da342d766d4117309c012a106e75952868130fec"
+      "bytes": 13601,
+      "sha256": "76456315aa7f117a85e5d2487d891cd2453c52be4573a2a016cbc30a089e2150"
     },
     {
       "path": "reality-archive.js",
@@ -318,8 +328,8 @@
     },
     {
       "path": "release-manifest.json",
-      "bytes": 18610,
-      "sha256": "7891cb135bc1bd1afb23448b8bd329376286575d7325541011850a4e1275e004"
+      "bytes": 19082,
+      "sha256": "be7d768d7a397f2576d2108a9033691c69d2d8a7f31633f3f060ce93c6a5e883"
     },
     {
       "path": "styles.css",
@@ -328,8 +338,8 @@
     },
     {
       "path": "sw.js",
-      "bytes": 3058,
-      "sha256": "bae2a295330a857f19842f4164d303f894993abebcc8b9d90b9a83ae6e466e4e"
+      "bytes": 3082,
+      "sha256": "ba87fac9833a3278c96bd6783abf02ace04b982f64705017898fb3689927e912"
     },
     {
       "path": "validation-data.js",
@@ -338,8 +348,8 @@
     },
     {
       "path": "weather-data.js",
-      "bytes": 8812,
-      "sha256": "9b61ce7fcfc00cc4242e661cb81dd511f563ae94a030901d9d96a5601162cf74"
+      "bytes": 8762,
+      "sha256": "96964614e0db69b66121042bb57c7e225f78a89b8345c6d6eddef3094f95f3ea"
     },
     {
       "path": "weather.html",
@@ -348,14 +358,15 @@
     },
     {
       "path": "weather.js",
-      "bytes": 4210,
-      "sha256": "e8143ceff46affcb6331236e6c20510033768d3e712692931e80241363621afc"
+      "bytes": 4250,
+      "sha256": "c7756bd65cf3462bf15f6115aa29f8e951a2052888bf6ad8bde03e52bcf186ac"
     }
   ],
   "notes": [
     "Deploy all listed files in one commit; do not deploy a partial set.",
     "release-inventory.json and all development/test/generator scripts are verification records and are not publish files.",
     "Excluded from publish: *.test.mjs, verify*.mjs, generate_mobile_pdf.py, add_pdf_links.swift, and unused Beijing 798/Narvik candidate assets.",
+    "remote-browser-qa.js is an external QA record and is not published.",
     "remote-browser-qa.js is an external QA record and is not published.",
     "remote-browser-qa.js is an external QA record and is not published.",
     "remote-browser-qa.js is an external QA record and is not published.",
