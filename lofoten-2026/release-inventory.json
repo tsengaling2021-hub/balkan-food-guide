@@ -1,15 +1,15 @@
 {
-  "release": "2026-12-09-final-gap-recovery",
-  "cache": "lofoten-next-v21-20261209",
+  "release": "2026-12-09-norway-departure-scope",
+  "cache": "lofoten-next-v22-20261209",
   "canonicalUrl": "https://tsengaling2021-hub.github.io/balkan-food-guide/lofoten-2026/",
-  "generatedAt": "2026-12-09T12:54:54.471Z",
+  "generatedAt": "2026-12-09T13:03:57.288Z",
   "deploymentRoot": "lofoten-2026/",
-  "fileCount": 70,
+  "fileCount": 69,
   "files": [
     {
       "path": "app.js",
-      "bytes": 37788,
-      "sha256": "fbd4357371d5ebd869e38666529d495ae7f2b03ad9cd2d7d4cbe956ef48fb16c"
+      "bytes": 32451,
+      "sha256": "e0e86a9c42a7d3ffca8b6dce04b24ed4a167fab2296b62cdb27c3c4700e22129"
     },
     {
       "path": "assets/a-fishing-village.jpg",
@@ -318,13 +318,8 @@
     },
     {
       "path": "release-manifest.json",
-      "bytes": 18743,
-      "sha256": "eb52fca92081a54d041533761011087132ae4caea0d71824ab8a218447f432eb"
-    },
-    {
-      "path": "route-recovery.js",
-      "bytes": 1566,
-      "sha256": "ff60b130754ef47f4882e9f448c46fb17c0a017c96dfcfe25c0f4bf1c2923c3b"
+      "bytes": 18610,
+      "sha256": "7891cb135bc1bd1afb23448b8bd329376286575d7325541011850a4e1275e004"
     },
     {
       "path": "styles.css",
@@ -333,8 +328,8 @@
     },
     {
       "path": "sw.js",
-      "bytes": 3080,
-      "sha256": "1fb8bd6dc643cf2afd4599014fe939595626bf247af4426a9e945657a2605c9a"
+      "bytes": 3058,
+      "sha256": "bae2a295330a857f19842f4164d303f894993abebcc8b9d90b9a83ae6e466e4e"
     },
     {
       "path": "validation-data.js",
@@ -370,7 +365,10 @@
     "remote-browser-qa.js is an external QA record and is not published.",
     "remote-browser-qa.js is an external QA record and is not published.",
     "remote-browser-qa.js is an external QA record and is not published.",
-    "The service-worker cache has 69 physical URL files plus the directory navigation alias; this inventory adds sw.js itself.",
+    "remote-browser-qa.js is an external QA record and is not published.",
+    "remote-browser-qa.js is an external QA record and is not published.",
+    "remote-browser-qa.js is an external QA record and is not published.",
+    "Meeting navigation, dynamic route recovery and changed-hotel navigation are excluded; basic POI map links remain.",
     "remote-browser-qa.js is an external QA record and is not published."
   ]
 }

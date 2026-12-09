@@ -1,15 +1,16 @@
 {
-  "release": "2026-12-09-final-gap-recovery",
-  "cache": "lofoten-next-v21-20261209",
+  "release": "2026-12-09-norway-departure-scope",
+  "cache": "lofoten-next-v22-20261209",
   "deploymentInventory": "release-inventory.json",
   "generatedAt": "2026-12-09T18:00:00+08:00",
   "dailyWorkflows": {
     "exactLabels": true,
     "permissionNearby": "requests device geolocation only after category tap; falls back to the current day city when denied or unavailable",
     "nearbyCategories": ["餐廳", "咖啡", "商店", "洗手間"],
-    "changedHotel": "traveler-confirmed name and coordinates persist per day; no automatic geocoding",
-    "routeRecovery": "uses only the ten sourced coordinates on covered days, excludes completed stops and proposes the next point in itinerary order",
-    "limitations": "straight-line distance is context only; live route, accessibility, opening hours and meeting-deadline feasibility are not calculated"
+    "changedHotel": "excluded from this departure edition",
+    "routeRecovery": "excluded from this departure edition",
+    "meetingNavigation": "excluded from this departure edition",
+    "basicMaps": "named POIs retain Google Maps, Apple Maps and nearby-search links"
   },
   "navigationCards": 93,
   "days": 15,
