@@ -1,6 +1,6 @@
 {
   "release": "2026-12-09-norway-departure-scope",
-  "cache": "lofoten-next-v38-20261211",
+  "cache": "lofoten-next-v39-20261211",
   "deploymentInventory": "release-inventory.json",
   "generatedAt": "2026-12-09T18:00:00+08:00",
   "dailyWorkflows": {
@@ -26,7 +26,8 @@
     "beijingTransit": "User supplied G2/G3 hotels; D2 alternative public transit routes, return by 11:00 departure, ticket sources; prior content gaps remain.",
     "music": "Eight original songs integrated directly into home and all daily pages; fixed bottom music anchor and return to itinerary; streaming links require internet.",
     "aurora": "Numeric practical heuristics and D5–11 lodging-area candidates; actual hotel and walking distances unverified.",
-    "beijingNearby": "User selected Temple of Earth west-to-south gate and Yonghe Temple, optional Wudaoying; Luo Hong removed; other alternatives retained. Taxi ETA and snow not guaranteed."
+    "beijingNearby": "User selected Temple of Earth west-to-south gate and Yonghe Temple, optional Wudaoying; Luo Hong removed; other alternatives retained. Taxi ETA and snow not guaranteed.",
+    "beijingPhotos": "Three licensed local photo files, primary D2 hero changed to Ditan; five photo instructions; only Ditan camera coordinate independently sourced; remaining search links prefilled."
   },
   "navigationCards": 108,
   "days": 15,
@@ -55,7 +56,7 @@
     ]
   },
   "photos": {
-    "cachedVerified": 17,
+    "cachedVerified": 20,
     "status": "partial",
     "assets": [
       {
@@ -279,6 +280,42 @@
         "sourcePage": "https://commons.wikimedia.org/wiki/File:Ume%C3%A5,_R%C3%A5dhusesplanaden.jpg",
         "sha256": "89dd3eeb17a3ecba15b85a8010c2a76e66837f56ebf39ada1ea07c32524ff56a",
         "visualInspection": "Previously sourced Umeå city winter photograph; not Birsta City."
+      },
+      {
+        "days": [
+          2
+        ],
+        "subject": "地壇方澤壇",
+        "path": "assets/ditan-altar.jpg",
+        "sourceRecord": "assets/ditan-altar.source.json",
+        "creator": "rheins",
+        "license": "CC BY 3.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:%E6%96%B9%E6%B3%BD%E5%9D%9B_-_Earth_Altar_-_2013.01_-_panoramio.jpg",
+        "sha256": "20caaf7262c5a703a37600666246706594ea42d26785e26600700b95aee9169f"
+      },
+      {
+        "days": [
+          2
+        ],
+        "subject": "雍和宮雪景",
+        "path": "assets/yonghe-snow.jpg",
+        "sourceRecord": "assets/yonghe-snow.source.json",
+        "creator": "Xin wood",
+        "license": "CC BY-SA 4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:%E9%9B%AA%E4%B8%AD%E7%9A%84%E9%9B%8D%E5%92%8C%E5%AE%AB2.jpg",
+        "sha256": "321ea4fffbe05591de748fc636e3bde8f259687e4314226525c0a5ad08e98869"
+      },
+      {
+        "days": [
+          2
+        ],
+        "subject": "雍和宮萬福閣",
+        "path": "assets/yonghe-wanfuge.jpg",
+        "sourceRecord": "assets/yonghe-wanfuge.source.json",
+        "creator": "Charlie fong",
+        "license": "CC BY-SA 4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Wanfuge_Pavillion_in_Yonghe_Temple.jpg",
+        "sha256": "0473e5870c85263e00dafb2662985a58b2ef5ea96985d0ee9ef219bb7d9405aa"
       }
     ],
     "excluded": [

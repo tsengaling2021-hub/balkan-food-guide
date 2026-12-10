@@ -1,15 +1,15 @@
 {
   "release": "2026-12-09-norway-departure-scope",
-  "cache": "lofoten-next-v38-20261211",
+  "cache": "lofoten-next-v39-20261211",
   "canonicalUrl": "https://tsengaling2021-hub.github.io/balkan-food-guide/lofoten-2026/",
-  "generatedAt": "2026-12-10T16:31:08.601Z",
+  "generatedAt": "2026-12-10T16:53:19.746Z",
   "deploymentRoot": "lofoten-2026/",
-  "fileCount": 71,
+  "fileCount": 77,
   "files": [
     {
       "path": "app.js",
-      "bytes": 49166,
-      "sha256": "70edd7824d611b3b10800f497cd76b36a20e93af63cfdcf4e50fc72164f93181"
+      "bytes": 52689,
+      "sha256": "c3541c0fcaafd9ba4f9a9f2e5cf96d7ba365d85f05152053052191671c396633"
     },
     {
       "path": "assets/a-fishing-village.jpg",
@@ -50,6 +50,16 @@
       "path": "assets/baitasi.source.json",
       "bytes": 3146,
       "sha256": "6aecb44aa07154931fcec6d77e225511918712584c5241418c21cf6e1881db8c"
+    },
+    {
+      "path": "assets/ditan-altar.jpg",
+      "bytes": 148073,
+      "sha256": "20caaf7262c5a703a37600666246706594ea42d26785e26600700b95aee9169f"
+    },
+    {
+      "path": "assets/ditan-altar.source.json",
+      "bytes": 692,
+      "sha256": "243a3ca98425cee9e799031fe41479adb2456258e52d086d5334b6de6895e880"
     },
     {
       "path": "assets/forbidden-city-northwest-corner.jpg",
@@ -180,6 +190,26 @@
       "path": "assets/umea-radhusesplanaden.source.json",
       "bytes": 597,
       "sha256": "33899a392909d3ba40904463d8db033970dd662f4005d304726304f826c41f7f"
+    },
+    {
+      "path": "assets/yonghe-snow.jpg",
+      "bytes": 215403,
+      "sha256": "321ea4fffbe05591de748fc636e3bde8f259687e4314226525c0a5ad08e98869"
+    },
+    {
+      "path": "assets/yonghe-snow.source.json",
+      "bytes": 663,
+      "sha256": "3bf2ea76e9b5fbda33599f7d7bbbfe57b068031eb1fe1dbc7f46257fcafde347"
+    },
+    {
+      "path": "assets/yonghe-wanfuge.jpg",
+      "bytes": 225673,
+      "sha256": "0473e5870c85263e00dafb2662985a58b2ef5ea96985d0ee9ef219bb7d9405aa"
+    },
+    {
+      "path": "assets/yonghe-wanfuge.source.json",
+      "bytes": 664,
+      "sha256": "de9403b3a124e765f0c622b51bf22181cf0ae3580245da3f5f4aaff1ca7be05a"
     },
     {
       "path": "currency.js",
@@ -328,8 +358,8 @@
     },
     {
       "path": "release-manifest.json",
-      "bytes": 20720,
-      "sha256": "ea6282c09c67a25baaba81e604ef59e04a277621307cc293bd6d7f1eca4d5198"
+      "bytes": 22334,
+      "sha256": "27b35df6629ec7c8fd5642e4d556d908dee2f1834bbbd9e7c4db6bdd43cebf8c"
     },
     {
       "path": "styles.css",
@@ -338,8 +368,8 @@
     },
     {
       "path": "sw.js",
-      "bytes": 3271,
-      "sha256": "8d791307bac5a0efb3397de8e3ea3a7a50974baf8003d0815f0723cea3097f3b"
+      "bytes": 3316,
+      "sha256": "f4b4bd92da81216882592f241af9a42ce4e86b20e6bdee3793f82a8ba343c347"
     },
     {
       "path": "validation-data.js",
@@ -366,6 +396,8 @@
     "Deploy all listed files in one commit; do not deploy a partial set.",
     "release-inventory.json and all development/test/generator scripts are verification records and are not publish files.",
     "Excluded from publish: *.test.mjs, verify*.mjs, generate_mobile_pdf.py, add_pdf_links.swift, and unused Beijing 798/Narvik candidate assets.",
+    "remote-browser-qa.js is an external QA record and is not published.",
+    "remote-browser-qa.js is an external QA record and is not published.",
     "remote-browser-qa.js is an external QA record and is not published.",
     "remote-browser-qa.js is an external QA record and is not published.",
     "remote-browser-qa.js is an external QA record and is not published.",
