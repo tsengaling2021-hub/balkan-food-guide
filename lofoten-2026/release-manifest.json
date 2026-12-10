@@ -1,6 +1,6 @@
 {
   "release": "2026-12-09-norway-departure-scope",
-  "cache": "lofoten-next-v32-20261210",
+  "cache": "lofoten-next-v33-20261210",
   "deploymentInventory": "release-inventory.json",
   "generatedAt": "2026-12-09T18:00:00+08:00",
   "dailyWorkflows": {
@@ -22,7 +22,7 @@
     "line": "Same canonical URL; cached navigation can recover query variants; LINE native offline storage is not guaranteed.",
     "mealPlan": "All 15 days breakfast/lunch/dinner from original agency itinerary pages 8–14; self-paid and included distinguished.",
     "beijingMeals": "Five sourced candidates; D1 accommodation conditional and hours not verified; D2 published hours and estimated per-person costs, date marked.",
-    "contentGaps": "Partial: 13 matched POI photo cards, 12 expanded stories, music entry, direct pair costs, agency hotel names and nearby supermarket search. Individual store hours, restaurant counts and real food photos incomplete."
+    "contentGaps": "Expanded remaining attraction stories; photos and restaurant/supermarket evidence still incomplete."
   },
   "navigationCards": 101,
   "days": 15,
