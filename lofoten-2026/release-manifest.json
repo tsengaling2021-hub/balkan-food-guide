@@ -1,6 +1,6 @@
 {
   "release": "2026-12-09-norway-departure-scope",
-  "cache": "lofoten-next-v23-20261209",
+  "cache": "lofoten-next-v24-20261210",
   "deploymentInventory": "release-inventory.json",
   "generatedAt": "2026-12-09T18:00:00+08:00",
   "dailyWorkflows": {
@@ -17,7 +17,7 @@
     "meetingNavigation": "excluded from this departure edition",
     "basicMaps": "named POIs retain Google Maps, Apple Maps and nearby-search links"
   },
-  "navigationCards": 93,
+  "navigationCards": 96,
   "days": 15,
   "lockedPalettes": {
     "beijing": [
@@ -374,7 +374,7 @@
       14,
       15
     ],
-    "pricedDishes": 9,
+    "pricedDishes": 11,
     "status": "incomplete",
     "qualification": "Supported means a named official menu URL and priced dish only; it does not establish exact dish photo, booking, current opening, free time, or itinerary feasibility. D4 Orangeriet's lunch dish changes weekly; D5 Mandel is a dated 2026 Christmas menu; D7 Fjällköket requires schedule and booking checks. McDonald's branch pricing remains withheld because official terms say each restaurant sets its own prices."
   },
@@ -393,9 +393,9 @@
     "path": "lofoten-15-day-mobile-guide.pdf",
     "pages": 17,
     "clickableLinks": 17,
-    "sha256": "e19395c7108a1865d684624521fb99c1520d8deedded7d4930b06fe3094f7e53",
+    "sha256": "cec0401c92f3b7db46d38ddec9dd3fa882e244884414055cb799bb52d04f3d4b",
     "visualInspectionRequired": false,
-    "visualInspection": "2026-12-09 v23: 17-page contact sheet inspected; D4 city photo, D2 exterior and updated weather summaries visible. PDF is a condensed backup, not a complete replica of interactive cards."
+    "visualInspection": "v24 17-page contact sheet inspected; D4 photo and two new meals included; condensed backup."
   },
   "realDeviceTests": {
     "claimed": false,

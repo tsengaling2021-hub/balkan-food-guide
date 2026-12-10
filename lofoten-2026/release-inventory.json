@@ -1,15 +1,15 @@
 {
   "release": "2026-12-09-norway-departure-scope",
-  "cache": "lofoten-next-v23-20261209",
+  "cache": "lofoten-next-v24-20261210",
   "canonicalUrl": "https://tsengaling2021-hub.github.io/balkan-food-guide/lofoten-2026/",
-  "generatedAt": "2026-12-09T15:42:22.550Z",
+  "generatedAt": "2026-12-10T04:29:53.655Z",
   "deploymentRoot": "lofoten-2026/",
   "fileCount": 71,
   "files": [
     {
       "path": "app.js",
-      "bytes": 33649,
-      "sha256": "484fb232d5b3c470f91e240aaf5262d10aabe47f03b44140d1066a821c258300"
+      "bytes": 33772,
+      "sha256": "3a8722a3e1aadea833b5644a7b22752c2083b402fe0543aa29febae582ea412c"
     },
     {
       "path": "assets/a-fishing-village.jpg",
@@ -188,8 +188,8 @@
     },
     {
       "path": "data.js",
-      "bytes": 10140,
-      "sha256": "baf0980943e785b9b209dc94c27efbce747d7f6cf15bc64438f3c1f6b1f7d833"
+      "bytes": 10164,
+      "sha256": "89c0c33cdccfbcfc8c0d0a0051377315e6b5a57257bdae21a4ca7ee3189a5b09"
     },
     {
       "path": "day-1.html",
@@ -288,8 +288,8 @@
     },
     {
       "path": "lofoten-15-day-mobile-guide.pdf",
-      "bytes": 3727269,
-      "sha256": "e19395c7108a1865d684624521fb99c1520d8deedded7d4930b06fe3094f7e53"
+      "bytes": 3758134,
+      "sha256": "cec0401c92f3b7db46d38ddec9dd3fa882e244884414055cb799bb52d04f3d4b"
     },
     {
       "path": "manifest.webmanifest",
@@ -318,8 +318,8 @@
     },
     {
       "path": "poi-data.js",
-      "bytes": 13601,
-      "sha256": "76456315aa7f117a85e5d2487d891cd2453c52be4573a2a016cbc30a089e2150"
+      "bytes": 15146,
+      "sha256": "1f648d161997457aba8fb03b84646489c1c24c057a8ffd164cb4af5bed006a38"
     },
     {
       "path": "reality-archive.js",
@@ -328,8 +328,8 @@
     },
     {
       "path": "release-manifest.json",
-      "bytes": 19082,
-      "sha256": "be7d768d7a397f2576d2108a9033691c69d2d8a7f31633f3f060ce93c6a5e883"
+      "bytes": 18988,
+      "sha256": "48d6f0ba9acbdc0d95667f85a6f0edd6af9e879e09f943bb83c73a91b08bfd6d"
     },
     {
       "path": "styles.css",
@@ -339,7 +339,7 @@
     {
       "path": "sw.js",
       "bytes": 3082,
-      "sha256": "ba87fac9833a3278c96bd6783abf02ace04b982f64705017898fb3689927e912"
+      "sha256": "1038c75b391bf290c2e8e883d1a05760a0b00005f21b8dedde634bfd8e9f94fd"
     },
     {
       "path": "validation-data.js",
@@ -366,6 +366,7 @@
     "Deploy all listed files in one commit; do not deploy a partial set.",
     "release-inventory.json and all development/test/generator scripts are verification records and are not publish files.",
     "Excluded from publish: *.test.mjs, verify*.mjs, generate_mobile_pdf.py, add_pdf_links.swift, and unused Beijing 798/Narvik candidate assets.",
+    "remote-browser-qa.js is an external QA record and is not published.",
     "remote-browser-qa.js is an external QA record and is not published.",
     "remote-browser-qa.js is an external QA record and is not published.",
     "remote-browser-qa.js is an external QA record and is not published.",

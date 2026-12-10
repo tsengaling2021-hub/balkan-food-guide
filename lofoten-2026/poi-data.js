@@ -18,7 +18,7 @@ window.LOFOTEN_POIS = [
   [3,'attraction','Stortorget','Gävle'],[3,'attraction','Drottninggatan','Gävle'],[3,'attraction','Berggrenska gården','Gävle'],
   [3,'attraction','Stenstan','Sundsvall'],[3,'shop','Made in Medelpad','Sundsvall','分店與營業待查'],[3,'shop','Kaisa-Marja','Sundsvall','分店與營業待查'],[3,'shop','IDO','Sundsvall','分店與營業待查'],[3,'cafe','Stenstans bageri','Sundsvall','分店、菜單、價格與營業待查'],
   [3,'restaurant','Restaurant S:ta Clara','Sundsvall','Trädgårdsgatan 22；主餐候選；官方菜單證據'],
-  [4,'shop','Livli Sundsvall（原 Birsta City）','Sundsvall'],[4,'shop','Hemslöjden','Umeå','實際店名、分店與營業待查'],[4,'shop','DUÅ','Umeå','實際店名、分店與營業待查'],[4,'shop','Eljest','Umeå','實際店名、分店與營業待查'],[4,'shop','Costas','Umeå','實際店名、分店與營業待查'],[4,'restaurant','Orangeriet Boule & Bistro','Umeå','Kungsgatan 71；官方菜單價格與 Visit Umeå 地址證據；當週菜色、自由用餐時間與 12 月營業仍需行前重查'],
+  [4,'attraction','于默奧市政廳大道 / Rådhusesplanaden','Umeå','1888 年大火後，白樺成為重建市區的特色，也有助阻隔火勢。若領隊安排市中心停留，從行人步道沿白樺大道朝市政廳拍攝，不必另繞路；人行道結冰時不勉強前往。'],[4,'shop','Livli Sundsvall（行程表：Birsta City）','Sundsvall'],[4,'shop','Hemslöjden','Umeå','實際店名、分店與營業待查'],[4,'shop','DUÅ','Umeå','實際店名、分店與營業待查'],[4,'shop','Eljest','Umeå','實際店名、分店與營業待查'],[4,'shop','Costas','Umeå','實際店名、分店與營業待查'],[4,'restaurant','Orangeriet Boule & Bistro','Umeå','Kungsgatan 71；官方菜單價格與 Visit Umeå 地址證據；當週菜色、自由用餐時間與 12 月營業仍需行前重查'],
   [5,'attraction','Västerbottens museum','Umeå'],[5,'attraction','Sara kulturhus','Skellefteå'],[5,'restaurant','Restaurang Mandel','Skellefteå','Sara Kulturhus／The Wood Hotel 4 樓；官方 2026 聖誕分享菜單；需訂位且團體時程優先'],[5,'attraction','Nordanå','Skellefteå','時間足夠且領隊允許才前往'],[5,'attraction','Bonnstan','Skellefteå','時間足夠且領隊允許才前往'],
   [6,'attraction','Gammelstads kyrkstad / Gammelstad Church Town','Luleå'],[6,'shop','Arctic Collection','Luleå','候選；分店與營業待查'],[6,'shop','Lapland Heartwork','Luleå','候選；分店與營業待查'],[6,'shop','Wild Design','Luleå','候選；分店與營業待查'],
   [7,'shop','Karin Vasara','Kiruna','自由時間候選；營業待查'],[7,'shop','Ateljénord','Kiruna','自由時間候選；營業待查'],[7,'shop','JW Lindgren','Kiruna','自由時間候選；營業待查'],[7,'attraction','Abisko nationalpark / Abisko National Park','Abisko'],[7,'restaurant','Brasserie Fjällköket','Abisko','Abisko Mountain Lodge, Lapportsvägen 30；官方冬季菜單；需訂位且是否有自由用餐時間未確認'],
@@ -73,3 +73,8 @@ window.LOFOTEN_POIS=window.LOFOTEN_POIS.filter(p=>!(p.day===2&&p.city.includes('
  {day:2,type:'attraction',name:'故宫午门外 / Meridian Gate exterior',city:'北京 Beijing',note:'拍城牆、午門與筒子河外圍；是否可停留依當日安檢與管制。'},
  {day:2,type:'attraction',name:'故宫西北角楼外 / Forbidden City northwest corner tower exterior',city:'北京 Beijing',note:'外圍拍照點；不安排入宮，預留叫車返回飯店時間。'}
 ]);
+
+window.LOFOTEN_POIS.push({day:4,type:'restaurant',name:'Hello Kebab / 烤肉餐',city:'Livli Sundsvall',note:'商場入口樓層；若領隊確認在商場午餐才前往。官方每週午餐菜單，當日價格與外帶待確認。'},{day:4,type:'restaurant',name:'Huckleberry / 雞肉午餐',city:'Livli Sundsvall',note:'商場入口樓層；午餐 10:00–14:00（當地時間），當日菜單及營業須確認。'});
+window.LOFOTEN_MENUS['Hello Kebab / 烤肉餐']={id:'livli-kebab',zh:'烤肉盤（含飲料）',local:'Gyrostallrik',en:'Gyros plate',price:110,currency:'SEK',source:'Livli 官方每週午餐菜單；當日價格待確認',sourceUrl:'https://www.livli.com/sundsvall/sv/veckans-luncher'};
+window.LOFOTEN_MENUS['Huckleberry / 雞肉午餐']={id:'livli-huckleberry',zh:'雞胸配煎馬鈴薯',local:'Kycklingfilé med stekt potatis',en:'Chicken breast with fried potatoes',price:119,currency:'SEK',source:'Livli 官方每週午餐菜單；當日價格待確認',sourceUrl:'https://www.livli.com/sundsvall/sv/veckans-luncher'};
+window.LOFOTEN_DINING_EVIDENCE[3].detail='Livli 商場午餐候選：Hello Kebab 110 SEK（雙人220）、Huckleberry 119 SEK（雙人238）；須領隊確認。于默奧 Orangeriet 145 SEK。';
