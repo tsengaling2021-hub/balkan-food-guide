@@ -1,4 +1,4 @@
-const VERSION='lofoten-next-v35-20261211';
+const VERSION='lofoten-next-v36-20261211';
 const DAY_PAGES=Array.from({length:15},(_,i)=>`./day-${i+1}.html`);
 const PHOTO_FILES=['umea-radhusesplanaden','gammelstad-candidate','henningsvaer-candidate','nyhavn-candidate','reine-candidate','stockholm-candidate','svolvaer-candidate','tromso-candidate','gavle-stortorget','sara-kulturhus','abisko-aurora','lofotr-exterior','lofotr-footwear','a-fishing-village','arctic-cathedral','baitasi','forbidden-city-northwest-corner'].flatMap(name=>[`./assets/${name}.jpg`,`./assets/${name}.source.json`]);
 const REQUIRED=['./','./index.html',...DAY_PAGES,'./weather.html','./weather-data.js','./weather.js','./currency.js','./reality-archive.js','./validation-data.js','./nordic-cafe-playlist.html','./styles.css','./features.css','./photo.css','./data.js','./poi-data.js','./map-data.js','./app.js','./manifest.webmanifest','./icon.svg','./offline.html','./release-manifest.json','./external-acquisition-manifest.json',...PHOTO_FILES,'./lofoten-15-day-mobile-guide.pdf'];
