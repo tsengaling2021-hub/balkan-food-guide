@@ -1,6 +1,6 @@
 {
   "release": "2026-12-09-norway-departure-scope",
-  "cache": "lofoten-next-v39-20261211",
+  "cache": "lofoten-next-v40-20261211",
   "deploymentInventory": "release-inventory.json",
   "generatedAt": "2026-12-09T18:00:00+08:00",
   "dailyWorkflows": {
@@ -56,7 +56,7 @@
     ]
   },
   "photos": {
-    "cachedVerified": 20,
+    "cachedVerified": 38,
     "status": "partial",
     "assets": [
       {
@@ -316,6 +316,223 @@
         "license": "CC BY-SA 4.0",
         "sourcePage": "https://commons.wikimedia.org/wiki/File:Wanfuge_Pavillion_in_Yonghe_Temple.jpg",
         "sha256": "0473e5870c85263e00dafb2662985a58b2ef5ea96985d0ee9ef219bb7d9405aa"
+      },
+      {
+        "days": [
+          2
+        ],
+        "subject": "Drottninggatan, Stockholm 2024",
+        "path": "assets/stockholm-drottninggatan.jpg",
+        "sourceRecord": "assets/stockholm-drottninggatan.source.json",
+        "creator": "Ssu",
+        "license": "CC BY-SA 4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Drottninggatan,_Stockholm_2024.jpg",
+        "sha256": "01fb4623af1e04147a0781daaed55815b8c2c60ee36a080fd58988af753f2d2c"
+      },
+      {
+        "days": [
+          3
+        ],
+        "subject": "Drottninggatan, Gävle",
+        "path": "assets/gavle-drottninggatan.jpg",
+        "sourceRecord": "assets/gavle-drottninggatan.source.json",
+        "creator": "I99pema",
+        "license": "CC BY-SA 4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Drottninggatan,_G%C3%A4vle.jpg",
+        "sha256": "3ef9b3fb779a1566449de8548683d6ce0162ab07556c8bbfbaf7bd590873d810"
+      },
+      {
+        "days": [
+          3
+        ],
+        "subject": "Berggrenska gården 05",
+        "path": "assets/gavle-berggrenska.jpg",
+        "sourceRecord": "assets/gavle-berggrenska.source.json",
+        "creator": "Hans Lindqvist",
+        "license": "CC BY-SA 4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Berggrenska_g%C3%A5rden_05.jpg",
+        "sha256": "69353dafec8838d9a79eb9b2230396f1a1cde42950dfef4178a991e271073062"
+      },
+      {
+        "days": [
+          3
+        ],
+        "subject": "Storgatan 19, Sundsvall",
+        "path": "assets/sundsvall-stonecity.jpg",
+        "sourceRecord": "assets/sundsvall-stonecity.source.json",
+        "creator": "Gyllene snittet",
+        "license": "CC BY-SA 4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Storgatan_19,_Sundsvall.jpg",
+        "sha256": "8888371f037b78223d56d8d16b9be648997ffafa8c154004c503c8ab5f5bb670"
+      },
+      {
+        "days": [
+          5
+        ],
+        "subject": "Västerbottens Museum",
+        "path": "assets/umea-museum.jpg",
+        "sourceRecord": "assets/umea-museum.source.json",
+        "creator": "Fredriklarssonphotography",
+        "license": "CC BY-SA 4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:V%C3%A4sterbottens_Museum.jpg",
+        "sha256": "3881ee9d4da7a5834ad466e3e7fb040b41570a6dc2798b9d2bbd8fd7b97b985f"
+      },
+      {
+        "days": [
+          5
+        ],
+        "subject": "Skelleftea museum",
+        "path": "assets/skelleftea-nordana.jpg",
+        "sourceRecord": "assets/skelleftea-nordana.source.json",
+        "creator": "Jlundqvi",
+        "license": "CC BY 3.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Skelleftea_museum.jpg",
+        "sha256": "598d0f9f40fa0d45d7adec4670acf6c16e0df8d0ec3b548d41d59be2e7fe1d2b"
+      },
+      {
+        "days": [
+          5
+        ],
+        "subject": "Skellefteå Bonnstan",
+        "path": "assets/skelleftea-bonnstan.jpg",
+        "sourceRecord": "assets/skelleftea-bonnstan.source.json",
+        "creator": "Henrik Sendelbach",
+        "license": "CC BY-SA 3.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Skellefte%C3%A5_Bonnstan.jpg",
+        "sha256": "22ae6bf79d8a2c0e0c9a530fa06e36354618b20331992dbe6d36ae6688b1cc65"
+      },
+      {
+        "days": [
+          8
+        ],
+        "subject": "Svinøya i Svolvær",
+        "path": "assets/svinoya-view.jpg",
+        "sourceRecord": "assets/svinoya-view.source.json",
+        "creator": "Brianaslak",
+        "license": "CC BY-SA 4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Svin%C3%B8ya_i_Svolv%C3%A6r.jpg",
+        "sha256": "f012ed32b38f382e974037dbb3df02c18f2623b2ebb9e6dff553c1e79eaa099f"
+      },
+      {
+        "days": [
+          11,
+          12
+        ],
+        "subject": "Storgata Tromsø (1)",
+        "path": "assets/tromso-storgata.jpg",
+        "sourceRecord": "assets/tromso-storgata.source.json",
+        "creator": "Joehawkins",
+        "license": "CC BY-SA 4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Storgata_Troms%C3%B8_(1).jpg",
+        "sha256": "ef063d50261df1133feb66452dbea270720c47134c5a95d835d70b4e730141f0"
+      },
+      {
+        "days": [
+          12
+        ],
+        "subject": "The Polar Museum",
+        "path": "assets/tromso-polar-museum.jpg",
+        "sourceRecord": "assets/tromso-polar-museum.source.json",
+        "creator": "Bernt Rostad",
+        "license": "CC BY 2.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Polar_Museum.jpg",
+        "sha256": "460159aa8efefcaa5b51eb793c7be86bf462a7350e9e4bf9e0f8f9559a15675d"
+      },
+      {
+        "days": [
+          12
+        ],
+        "subject": "Tromsø harbour",
+        "path": "assets/tromso-city-harbour.jpg",
+        "sourceRecord": "assets/tromso-city-harbour.source.json",
+        "creator": "Martin Lindner",
+        "license": "CC BY-SA 3.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Troms%C3%B8_harbour.jpg",
+        "sha256": "19705a91852cd782d09296e5bcb0163844bf64dce442c65a023c5eca31acd55c"
+      },
+      {
+        "days": [
+          13
+        ],
+        "subject": "Copenhagen City Hall",
+        "path": "assets/copenhagen-cityhall.jpg",
+        "sourceRecord": "assets/copenhagen-cityhall.source.json",
+        "creator": "Scythian",
+        "license": "CC BY-SA 3.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Copenhagen_City_Hall.jpg",
+        "sha256": "4e0baa0e3300d0fad4ded85ff4ee27cd58e370e0376baed914c3bcbaf6d9cf82"
+      },
+      {
+        "days": [
+          13
+        ],
+        "subject": "20010807 Christiansborg",
+        "path": "assets/copenhagen-christiansborg.jpg",
+        "sourceRecord": "assets/copenhagen-christiansborg.source.json",
+        "creator": "Gouwenaar",
+        "license": "CC BY-SA 4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:20010807_Christiansborg.jpg",
+        "sha256": "e1ea8a2345c69a19c77fc61cf13d18d48327f3c97d6b75c4c159f2c7e92551ec"
+      },
+      {
+        "days": [
+          13
+        ],
+        "subject": "Copenhagen, Amalienborg",
+        "path": "assets/copenhagen-amalienborg.jpg",
+        "sourceRecord": "assets/copenhagen-amalienborg.source.json",
+        "creator": "Gerda Arendt",
+        "license": "CC0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Copenhagen,_Amalienborg.jpg",
+        "sha256": "90f282695a505cbb7ea8d0cbcfd35082ed273449a8a8de68b64be1a0bd084a22"
+      },
+      {
+        "days": [
+          13
+        ],
+        "subject": "Gefion Fountain Copenhagen",
+        "path": "assets/copenhagen-gefion.jpg",
+        "sourceRecord": "assets/copenhagen-gefion.source.json",
+        "creator": "Hartz",
+        "license": "CC BY-SA 3.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Gefion_Fountain_Copenhagen.jpg",
+        "sha256": "c9aea305c5692bba7b508f9841fb7a1b945ef80fbe616ec58a3250cfa0fa86ca"
+      },
+      {
+        "days": [
+          12
+        ],
+        "subject": "NOR-2016-Tromsø-Tromsø Cathedral",
+        "path": "assets/tromso-cathedral.jpg",
+        "sourceRecord": "assets/tromso-cathedral.source.json",
+        "creator": "Godot13",
+        "license": "CC BY-SA 4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:NOR-2016-Troms%C3%B8-Troms%C3%B8_Cathedral.jpg",
+        "sha256": "f3f467121414455e09ccf8f8a30b5b4b9b02edc8b06f6cc4216fc616b586200f"
+      },
+      {
+        "days": [
+          14
+        ],
+        "subject": "Beijing Drum Tower",
+        "path": "assets/beijing-drumtower.jpg",
+        "sourceRecord": "assets/beijing-drumtower.source.json",
+        "creator": "Toadspike",
+        "license": "CC BY-SA 4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Beijing_Drum_Tower.jpg",
+        "sha256": "6e67093ac1f325c157488955973f3b79b71d38b65982b354f79a442fd6b705a9"
+      },
+      {
+        "days": [
+          2
+        ],
+        "subject": "Meridian Gate of the Forbidden City",
+        "path": "assets/beijing-meridian.jpg",
+        "sourceRecord": "assets/beijing-meridian.source.json",
+        "creator": "そらみみ",
+        "license": "CC BY-SA 4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Meridian_Gate_of_the_Forbidden_City.jpg",
+        "sha256": "498cc20e5dbb764eeb533015b0455bb9da56a6e30f3104607c78098025f77ce6"
       }
     ],
     "excluded": [

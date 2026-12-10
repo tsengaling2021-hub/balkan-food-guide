@@ -1,15 +1,15 @@
 {
   "release": "2026-12-09-norway-departure-scope",
-  "cache": "lofoten-next-v39-20261211",
+  "cache": "lofoten-next-v40-20261211",
   "canonicalUrl": "https://tsengaling2021-hub.github.io/balkan-food-guide/lofoten-2026/",
-  "generatedAt": "2026-12-10T16:53:19.746Z",
+  "generatedAt": "2026-12-10T23:19:51.387Z",
   "deploymentRoot": "lofoten-2026/",
-  "fileCount": 77,
+  "fileCount": 113,
   "files": [
     {
       "path": "app.js",
-      "bytes": 52689,
-      "sha256": "c3541c0fcaafd9ba4f9a9f2e5cf96d7ba365d85f05152053052191671c396633"
+      "bytes": 64312,
+      "sha256": "0cb39303654c1294fe9cfcd46128fe613be6ad0ab31fe9f34b68d14645f41fee"
     },
     {
       "path": "assets/a-fishing-village.jpg",
@@ -52,6 +52,66 @@
       "sha256": "6aecb44aa07154931fcec6d77e225511918712584c5241418c21cf6e1881db8c"
     },
     {
+      "path": "assets/beijing-drumtower.jpg",
+      "bytes": 193402,
+      "sha256": "6e67093ac1f325c157488955973f3b79b71d38b65982b354f79a442fd6b705a9"
+    },
+    {
+      "path": "assets/beijing-drumtower.source.json",
+      "bytes": 3806,
+      "sha256": "2045e847e88732aa855aa4514217df8518a94f1489f06b4546252775f0ece33b"
+    },
+    {
+      "path": "assets/beijing-meridian.jpg",
+      "bytes": 191315,
+      "sha256": "498cc20e5dbb764eeb533015b0455bb9da56a6e30f3104607c78098025f77ce6"
+    },
+    {
+      "path": "assets/beijing-meridian.source.json",
+      "bytes": 4453,
+      "sha256": "4e89953aa3b06ac47baf3ae1649138c8368d191927195f326e9212c95f544499"
+    },
+    {
+      "path": "assets/copenhagen-amalienborg.jpg",
+      "bytes": 239836,
+      "sha256": "90f282695a505cbb7ea8d0cbcfd35082ed273449a8a8de68b64be1a0bd084a22"
+    },
+    {
+      "path": "assets/copenhagen-amalienborg.source.json",
+      "bytes": 3900,
+      "sha256": "8bdb1c86a58f72ef19319cf4fb716abe61809c676e990289adf45ec04c15b2f9"
+    },
+    {
+      "path": "assets/copenhagen-christiansborg.jpg",
+      "bytes": 155919,
+      "sha256": "e1ea8a2345c69a19c77fc61cf13d18d48327f3c97d6b75c4c159f2c7e92551ec"
+    },
+    {
+      "path": "assets/copenhagen-christiansborg.source.json",
+      "bytes": 3383,
+      "sha256": "f0c0afd4f0c2003e3c832e180bcf51e44411f9c75ef7a76f9edf5adf2d368989"
+    },
+    {
+      "path": "assets/copenhagen-cityhall.jpg",
+      "bytes": 275588,
+      "sha256": "4e0baa0e3300d0fad4ded85ff4ee27cd58e370e0376baed914c3bcbaf6d9cf82"
+    },
+    {
+      "path": "assets/copenhagen-cityhall.source.json",
+      "bytes": 4366,
+      "sha256": "900f90bd6d6a0f77df41ce677999c52999d0ef6b61372cf71284305a73f8cdd5"
+    },
+    {
+      "path": "assets/copenhagen-gefion.jpg",
+      "bytes": 181373,
+      "sha256": "c9aea305c5692bba7b508f9841fb7a1b945ef80fbe616ec58a3250cfa0fa86ca"
+    },
+    {
+      "path": "assets/copenhagen-gefion.source.json",
+      "bytes": 4212,
+      "sha256": "936fcb269d77cc6b401408e6c8d12c2a015d130f537e7052a5f62139c4a6831d"
+    },
+    {
       "path": "assets/ditan-altar.jpg",
       "bytes": 148073,
       "sha256": "20caaf7262c5a703a37600666246706594ea42d26785e26600700b95aee9169f"
@@ -80,6 +140,26 @@
       "path": "assets/gammelstad-candidate.source.json",
       "bytes": 3050,
       "sha256": "e1fbaf88f47f1304f65773029d9ea9d3d46f6969680eaa9eae3272b2c0ca384b"
+    },
+    {
+      "path": "assets/gavle-berggrenska.jpg",
+      "bytes": 214881,
+      "sha256": "69353dafec8838d9a79eb9b2230396f1a1cde42950dfef4178a991e271073062"
+    },
+    {
+      "path": "assets/gavle-berggrenska.source.json",
+      "bytes": 4586,
+      "sha256": "ea9c45517a8bcaeb1457989c9d71eb0ed03b8bf03dbe88930cb5fbad8f40b570"
+    },
+    {
+      "path": "assets/gavle-drottninggatan.jpg",
+      "bytes": 238922,
+      "sha256": "3ef9b3fb779a1566449de8548683d6ce0162ab07556c8bbfbaf7bd590873d810"
+    },
+    {
+      "path": "assets/gavle-drottninggatan.source.json",
+      "bytes": 4316,
+      "sha256": "748ea3d4c0772827b95d07aaebcb4a6ebc962aee0bb83ff0b5c41a367924b859"
     },
     {
       "path": "assets/gavle-stortorget.jpg",
@@ -152,6 +232,26 @@
       "sha256": "ab60d380d5ab76b15bf640b25785bb71c2786b7e2c17c703dba4a7382fbc5dca"
     },
     {
+      "path": "assets/skelleftea-bonnstan.jpg",
+      "bytes": 140194,
+      "sha256": "22ae6bf79d8a2c0e0c9a530fa06e36354618b20331992dbe6d36ae6688b1cc65"
+    },
+    {
+      "path": "assets/skelleftea-bonnstan.source.json",
+      "bytes": 4709,
+      "sha256": "1a4e74591cd0478b9362bb55de8e223d9d5289cca022027e9dfb94284e0f236e"
+    },
+    {
+      "path": "assets/skelleftea-nordana.jpg",
+      "bytes": 232425,
+      "sha256": "598d0f9f40fa0d45d7adec4670acf6c16e0df8d0ec3b548d41d59be2e7fe1d2b"
+    },
+    {
+      "path": "assets/skelleftea-nordana.source.json",
+      "bytes": 4262,
+      "sha256": "e03f855d999864bc45b6e411314e25befb38c1d704e8743e3f4d0d73193d86c5"
+    },
+    {
       "path": "assets/stockholm-candidate.jpg",
       "bytes": 136996,
       "sha256": "5fdd4db9adfac6b72e12a4df8001d83d1612514c08632fd72904785d5609babc"
@@ -160,6 +260,36 @@
       "path": "assets/stockholm-candidate.source.json",
       "bytes": 3934,
       "sha256": "8988cad5f56942a84c26b634b881480480134eac617fbd389e1a5b6256001e95"
+    },
+    {
+      "path": "assets/stockholm-drottninggatan.jpg",
+      "bytes": 278131,
+      "sha256": "01fb4623af1e04147a0781daaed55815b8c2c60ee36a080fd58988af753f2d2c"
+    },
+    {
+      "path": "assets/stockholm-drottninggatan.source.json",
+      "bytes": 4417,
+      "sha256": "c1e655317358c1684213d051a97d6acad62a47f933fcf048aadeafc150e8d78f"
+    },
+    {
+      "path": "assets/sundsvall-stonecity.jpg",
+      "bytes": 273627,
+      "sha256": "8888371f037b78223d56d8d16b9be648997ffafa8c154004c503c8ab5f5bb670"
+    },
+    {
+      "path": "assets/sundsvall-stonecity.source.json",
+      "bytes": 3556,
+      "sha256": "bd5fb6fa6fe2d391912dba9fc84ec788073b8fcdfc1629ef45cd5d283fbd2f87"
+    },
+    {
+      "path": "assets/svinoya-view.jpg",
+      "bytes": 186682,
+      "sha256": "f012ed32b38f382e974037dbb3df02c18f2623b2ebb9e6dff553c1e79eaa099f"
+    },
+    {
+      "path": "assets/svinoya-view.source.json",
+      "bytes": 4814,
+      "sha256": "6520f9650785429c291b7c400d3edd69eadb19a0d71dbb08e5f4a342019ee854"
     },
     {
       "path": "assets/svolvaer-candidate.jpg",
@@ -180,6 +310,56 @@
       "path": "assets/tromso-candidate.source.json",
       "bytes": 3717,
       "sha256": "d2c2d221186f9e82fe71e37e0fe88be01b3a7aa546334d89b2fc59b1123f149f"
+    },
+    {
+      "path": "assets/tromso-cathedral.jpg",
+      "bytes": 192398,
+      "sha256": "f3f467121414455e09ccf8f8a30b5b4b9b02edc8b06f6cc4216fc616b586200f"
+    },
+    {
+      "path": "assets/tromso-cathedral.source.json",
+      "bytes": 10384,
+      "sha256": "baa73c4f1143194bad7e301499f06558452bc97c446db180bff2e51ec9070347"
+    },
+    {
+      "path": "assets/tromso-city-harbour.jpg",
+      "bytes": 171049,
+      "sha256": "19705a91852cd782d09296e5bcb0163844bf64dce442c65a023c5eca31acd55c"
+    },
+    {
+      "path": "assets/tromso-city-harbour.source.json",
+      "bytes": 3731,
+      "sha256": "20ed767e62118d2d510c8f601eac0d7c6e2adb12536d4cee006cbcf27784bd2c"
+    },
+    {
+      "path": "assets/tromso-polar-museum.jpg",
+      "bytes": 211282,
+      "sha256": "460159aa8efefcaa5b51eb793c7be86bf462a7350e9e4bf9e0f8f9559a15675d"
+    },
+    {
+      "path": "assets/tromso-polar-museum.source.json",
+      "bytes": 4856,
+      "sha256": "c2020a1cc8e4fe7403d7875a9604ba74327eb716b809dd5eabaa25f24e1c88e7"
+    },
+    {
+      "path": "assets/tromso-storgata.jpg",
+      "bytes": 131541,
+      "sha256": "ef063d50261df1133feb66452dbea270720c47134c5a95d835d70b4e730141f0"
+    },
+    {
+      "path": "assets/tromso-storgata.source.json",
+      "bytes": 4073,
+      "sha256": "69cf3ffa65c42aaec93015bdfb1dec72c8e126dff8ee83bced4df5a7c1582101"
+    },
+    {
+      "path": "assets/umea-museum.jpg",
+      "bytes": 200692,
+      "sha256": "3881ee9d4da7a5834ad466e3e7fb040b41570a6dc2798b9d2bbd8fd7b97b985f"
+    },
+    {
+      "path": "assets/umea-museum.source.json",
+      "bytes": 4412,
+      "sha256": "288869934d4c6bf5eb5081497010fe8560fe23c056d6200356e68e54b7116069"
     },
     {
       "path": "assets/umea-radhusesplanaden.jpg",
@@ -358,8 +538,8 @@
     },
     {
       "path": "release-manifest.json",
-      "bytes": 22334,
-      "sha256": "27b35df6629ec7c8fd5642e4d556d908dee2f1834bbbd9e7c4db6bdd43cebf8c"
+      "bytes": 30733,
+      "sha256": "183792b880b2de9a72236984c4e41bd6446f4fe0529bdd155bc550f30d18afc5"
     },
     {
       "path": "styles.css",
@@ -368,8 +548,8 @@
     },
     {
       "path": "sw.js",
-      "bytes": 3316,
-      "sha256": "f4b4bd92da81216882592f241af9a42ce4e86b20e6bdee3793f82a8ba343c347"
+      "bytes": 3695,
+      "sha256": "72416c67524fbbd78ebe72ea4029a2af727cb23d1203bf292f6ee57389217914"
     },
     {
       "path": "validation-data.js",
@@ -396,6 +576,9 @@
     "Deploy all listed files in one commit; do not deploy a partial set.",
     "release-inventory.json and all development/test/generator scripts are verification records and are not publish files.",
     "Excluded from publish: *.test.mjs, verify*.mjs, generate_mobile_pdf.py, add_pdf_links.swift, and unused Beijing 798/Narvik candidate assets.",
+    "remote-browser-qa.js is an external QA record and is not published.",
+    "remote-browser-qa.js is an external QA record and is not published.",
+    "remote-browser-qa.js is an external QA record and is not published.",
     "remote-browser-qa.js is an external QA record and is not published.",
     "remote-browser-qa.js is an external QA record and is not published.",
     "remote-browser-qa.js is an external QA record and is not published.",
