@@ -1,6 +1,6 @@
 {
   "release": "2026-12-09-norway-departure-scope",
-  "cache": "lofoten-next-v25-20261210",
+  "cache": "lofoten-next-v26-20261210",
   "deploymentInventory": "release-inventory.json",
   "generatedAt": "2026-12-09T18:00:00+08:00",
   "dailyWorkflows": {
@@ -15,7 +15,8 @@
     "changedHotel": "excluded from this departure edition",
     "routeRecovery": "excluded from this departure edition",
     "meetingNavigation": "excluded from this departure edition",
-    "basicMaps": "Named POIs retain map pins and direct Google Maps / Apple Maps walking directions; Beijing Amap location lookup; separate navigation panel and PDF backup."
+    "basicMaps": "Named POIs retain map pins and direct Google Maps / Apple Maps walking directions; Beijing Amap location lookup; separate navigation panel and PDF backup.",
+    "travelerUI": "No JSON archive export control or print button; simplified offline preparation; underlying archive remains preserved."
   },
   "navigationCards": 96,
   "days": 15,
