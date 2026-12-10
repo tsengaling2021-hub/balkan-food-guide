@@ -1,6 +1,6 @@
 {
   "release": "2026-12-09-norway-departure-scope",
-  "cache": "lofoten-next-v30-20261210",
+  "cache": "lofoten-next-v31-20261210",
   "deploymentInventory": "release-inventory.json",
   "generatedAt": "2026-12-09T18:00:00+08:00",
   "dailyWorkflows": {
@@ -399,9 +399,9 @@
     "path": "lofoten-15-day-mobile-guide.pdf",
     "pages": 17,
     "clickableLinks": 17,
-    "sha256": "5cb05cef5e9615c1441aa3bc152eb4c6ca779d6a04c7853e82f8bda8b49278fe",
+    "sha256": "b6fcb37990866c12ba39b96e207e04fc35638d9a6ee4169d9f4b73e37003ba78",
     "visualInspectionRequired": true,
-    "visualInspection": "v28 regenerated with updated weather; visual audit pending."
+    "visualInspection": "v31 updated Beijing restaurants and adjusted PDF layout; final inspection pending"
   },
   "realDeviceTests": {
     "claimed": false,
