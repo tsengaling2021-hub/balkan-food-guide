@@ -1,6 +1,6 @@
 {
   "release": "2026-12-09-norway-departure-scope",
-  "cache": "lofoten-next-v27-20261210",
+  "cache": "lofoten-next-v28-20261210",
   "deploymentInventory": "release-inventory.json",
   "generatedAt": "2026-12-09T18:00:00+08:00",
   "dailyWorkflows": {
@@ -17,7 +17,9 @@
     "meetingNavigation": "excluded from this departure edition",
     "basicMaps": "Named POIs retain map pins and direct Google Maps / Apple Maps walking directions; Beijing Amap location lookup; separate navigation panel and PDF backup.",
     "travelerUI": "No JSON archive export control or print button; simplified offline preparation; underlying archive remains preserved.",
-    "visual": "Country palette on full page and date tiles; visible top photo and homepage photo previews for D2–D14; transport days exempt."
+    "visual": "Country palette on full page and date tiles; visible top photo and homepage photo previews for D2–D14; transport days exempt.",
+    "content": "Expanded attraction context, safe photo framing, shop suggestions, daily dining budget alternatives (not verified menu prices).",
+    "line": "Same canonical URL; cached navigation can recover query variants; LINE native offline storage is not guaranteed."
   },
   "navigationCards": 96,
   "days": 15,
@@ -395,9 +397,9 @@
     "path": "lofoten-15-day-mobile-guide.pdf",
     "pages": 17,
     "clickableLinks": 17,
-    "sha256": "cec0401c92f3b7db46d38ddec9dd3fa882e244884414055cb799bb52d04f3d4b",
-    "visualInspectionRequired": false,
-    "visualInspection": "v24 17-page contact sheet inspected; D4 photo and two new meals included; condensed backup."
+    "sha256": "5cb05cef5e9615c1441aa3bc152eb4c6ca779d6a04c7853e82f8bda8b49278fe",
+    "visualInspectionRequired": true,
+    "visualInspection": "v28 regenerated with updated weather; visual audit pending."
   },
   "realDeviceTests": {
     "claimed": false,
@@ -450,9 +452,9 @@
   "weather": {
     "provider": "Open-Meteo Forecast API",
     "snapshot": "weather-data.js",
-    "retrievedAt": "2026-12-09T14:19:31.311Z",
-    "status": "partial",
-    "liveFallback": "missing city-date records only"
+    "retrievedAt": "2026-12-10T09:47:00.119Z",
+    "status": "complete",
+    "liveFallback": "Live refresh first, saved snapshot fallback"
   },
   "currency": {
     "provider": "ExchangeRate-API",
