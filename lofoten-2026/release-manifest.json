@@ -1,6 +1,6 @@
 {
   "release": "2026-12-09-norway-departure-scope",
-  "cache": "lofoten-next-v36-20261211",
+  "cache": "lofoten-next-v37-20261211",
   "deploymentInventory": "release-inventory.json",
   "generatedAt": "2026-12-09T18:00:00+08:00",
   "dailyWorkflows": {
@@ -25,9 +25,10 @@
     "contentGaps": "Expanded remaining attraction stories; photos and restaurant/supermarket evidence still incomplete.",
     "beijingTransit": "User supplied G2/G3 hotels; D2 alternative public transit routes, return by 11:00 departure, ticket sources; prior content gaps remain.",
     "music": "Eight original songs integrated directly into home and all daily pages; fixed bottom music anchor and return to itinerary; streaming links require internet.",
-    "aurora": "Numeric practical heuristics and D5–11 lodging-area candidates; actual hotel and walking distances unverified."
+    "aurora": "Numeric practical heuristics and D5–11 lodging-area candidates; actual hotel and walking distances unverified.",
+    "beijingNearby": "Two locally sourced optional alternatives; Luo Hong museum and Tianzhu town park. Actual snow, route ETA and park opening not verified. Original hotel list checked against agency itinerary."
   },
-  "navigationCards": 104,
+  "navigationCards": 106,
   "days": 15,
   "lockedPalettes": {
     "beijing": [
