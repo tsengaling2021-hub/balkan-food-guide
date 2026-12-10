@@ -1,15 +1,15 @@
 {
   "release": "2026-12-09-norway-departure-scope",
-  "cache": "lofoten-next-v34-20261210",
+  "cache": "lofoten-next-v35-20261211",
   "canonicalUrl": "https://tsengaling2021-hub.github.io/balkan-food-guide/lofoten-2026/",
-  "generatedAt": "2026-12-10T15:44:56.731Z",
+  "generatedAt": "2026-12-10T16:04:06.660Z",
   "deploymentRoot": "lofoten-2026/",
   "fileCount": 71,
   "files": [
     {
       "path": "app.js",
-      "bytes": 41449,
-      "sha256": "da6378227e2089587b598c6ac25d1091f576983d8ee51ab987e110d1bf959ced"
+      "bytes": 45802,
+      "sha256": "382479dc214b101e3ec5d4975b30d62aea69621333fbc44f5ca90524431df38a"
     },
     {
       "path": "assets/a-fishing-village.jpg",
@@ -273,8 +273,8 @@
     },
     {
       "path": "features.css",
-      "bytes": 12147,
-      "sha256": "36f311dca42579d5eee6ddc44fa382a6a9a28a2455144e94426bbb6db83b9887"
+      "bytes": 13081,
+      "sha256": "b1c51292b73879f05fbed27cda50579fea19f5ad817f507b8fdd2ad237549a92"
     },
     {
       "path": "icon.svg",
@@ -328,8 +328,8 @@
     },
     {
       "path": "release-manifest.json",
-      "bytes": 20224,
-      "sha256": "082e0a33ece465da80a0b50656f5a9c39b401586e576b6d4bd346215182538b1"
+      "bytes": 20397,
+      "sha256": "202d6088624a66860641ef418783fe783478b06b65dd95a647144c2c4d23fb3f"
     },
     {
       "path": "styles.css",
@@ -339,7 +339,7 @@
     {
       "path": "sw.js",
       "bytes": 3271,
-      "sha256": "fd62fee40fb719d2437d3c89b5882fd3360e624ebc477617ae0562832e7d8b3b"
+      "sha256": "8e4d6580439b6e04bc3e78b1492ecfff3bab43b868420b29376d55ee0b785a82"
     },
     {
       "path": "validation-data.js",
@@ -366,6 +366,7 @@
     "Deploy all listed files in one commit; do not deploy a partial set.",
     "release-inventory.json and all development/test/generator scripts are verification records and are not publish files.",
     "Excluded from publish: *.test.mjs, verify*.mjs, generate_mobile_pdf.py, add_pdf_links.swift, and unused Beijing 798/Narvik candidate assets.",
+    "remote-browser-qa.js is an external QA record and is not published.",
     "remote-browser-qa.js is an external QA record and is not published.",
     "remote-browser-qa.js is an external QA record and is not published.",
     "remote-browser-qa.js is an external QA record and is not published.",
