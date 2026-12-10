@@ -1,6 +1,6 @@
 {
   "release": "2026-12-09-norway-departure-scope",
-  "cache": "lofoten-next-v40-20261211",
+  "cache": "lofoten-next-v41-20261211",
   "deploymentInventory": "release-inventory.json",
   "generatedAt": "2026-12-09T18:00:00+08:00",
   "dailyWorkflows": {
@@ -56,7 +56,7 @@
     ]
   },
   "photos": {
-    "cachedVerified": 38,
+    "cachedVerified": 41,
     "status": "partial",
     "assets": [
       {
@@ -533,6 +533,42 @@
         "license": "CC BY-SA 4.0",
         "sourcePage": "https://commons.wikimedia.org/wiki/File:Meridian_Gate_of_the_Forbidden_City.jpg",
         "sha256": "498cc20e5dbb764eeb533015b0455bb9da56a6e30f3104607c78098025f77ce6"
+      },
+      {
+        "days": [
+          2
+        ],
+        "subject": "景山观妙亭",
+        "path": "assets/beijing-jingshan.jpg",
+        "sourceRecord": "assets/beijing-jingshan.source.json",
+        "creator": "Patrick20242023",
+        "license": "CC BY-SA 4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:%E6%99%AF%E5%B1%B1%E8%A7%82%E5%A6%99%E4%BA%AD.jpg",
+        "sha256": "bb0f3959ba0baca3621588988e926e68fc49b15644eb9913c840e5e075b9e1bc"
+      },
+      {
+        "days": [
+          2
+        ],
+        "subject": "恭王府雪景 - panoramio",
+        "path": "assets/beijing-princegong.jpg",
+        "sourceRecord": "assets/beijing-princegong.source.json",
+        "creator": "江上清风1961",
+        "license": "CC BY 3.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:%E6%81%AD%E7%8E%8B%E5%BA%9C%E9%9B%AA%E6%99%AF_-_panoramio.jpg",
+        "sha256": "49c0d94036e29615793cb7dd98686dd25d591346ea9c20738df41e0c2dea510e"
+      },
+      {
+        "days": [
+          11
+        ],
+        "subject": "Canis lupus-Wolf-Polar Park Norway-Bardu",
+        "path": "assets/polar-bardu-wolf.jpg",
+        "sourceRecord": "assets/polar-bardu-wolf.source.json",
+        "creator": "Hans-Petter Fjeld",
+        "license": "CC BY-SA 2.5",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Canis_lupus-Wolf-Polar_Park_Norway-Bardu.jpg",
+        "sha256": "b18467bdd16a26b0c0bcb8fa8ab863172c1ea4e0044a1ca752d2a85d1f8e4b28"
       }
     ],
     "excluded": [

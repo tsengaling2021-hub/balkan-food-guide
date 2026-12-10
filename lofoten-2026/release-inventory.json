@@ -1,15 +1,15 @@
 {
   "release": "2026-12-09-norway-departure-scope",
-  "cache": "lofoten-next-v40-20261211",
+  "cache": "lofoten-next-v41-20261211",
   "canonicalUrl": "https://tsengaling2021-hub.github.io/balkan-food-guide/lofoten-2026/",
-  "generatedAt": "2026-12-10T23:19:51.387Z",
+  "generatedAt": "2026-12-10T23:53:08.873Z",
   "deploymentRoot": "lofoten-2026/",
-  "fileCount": 113,
+  "fileCount": 119,
   "files": [
     {
       "path": "app.js",
-      "bytes": 64312,
-      "sha256": "0cb39303654c1294fe9cfcd46128fe613be6ad0ab31fe9f34b68d14645f41fee"
+      "bytes": 66082,
+      "sha256": "fbbc856faeeec2b281d8ff5f7f6f39da21659f88402f4dcb5a627bb1088fbf8a"
     },
     {
       "path": "assets/a-fishing-village.jpg",
@@ -62,6 +62,16 @@
       "sha256": "2045e847e88732aa855aa4514217df8518a94f1489f06b4546252775f0ece33b"
     },
     {
+      "path": "assets/beijing-jingshan.jpg",
+      "bytes": 371761,
+      "sha256": "bb0f3959ba0baca3621588988e926e68fc49b15644eb9913c840e5e075b9e1bc"
+    },
+    {
+      "path": "assets/beijing-jingshan.source.json",
+      "bytes": 4060,
+      "sha256": "4ca74d79c0339a0493157bbf04b83077235e7e669bc5fe858293d92151ef8774"
+    },
+    {
       "path": "assets/beijing-meridian.jpg",
       "bytes": 191315,
       "sha256": "498cc20e5dbb764eeb533015b0455bb9da56a6e30f3104607c78098025f77ce6"
@@ -70,6 +80,16 @@
       "path": "assets/beijing-meridian.source.json",
       "bytes": 4453,
       "sha256": "4e89953aa3b06ac47baf3ae1649138c8368d191927195f326e9212c95f544499"
+    },
+    {
+      "path": "assets/beijing-princegong.jpg",
+      "bytes": 321266,
+      "sha256": "49c0d94036e29615793cb7dd98686dd25d591346ea9c20738df41e0c2dea510e"
+    },
+    {
+      "path": "assets/beijing-princegong.source.json",
+      "bytes": 10671,
+      "sha256": "55d3c6c5049d7214e28414f38a832f59b5827643fbcdb92fe60a0afff154ec42"
     },
     {
       "path": "assets/copenhagen-amalienborg.jpg",
@@ -210,6 +230,16 @@
       "path": "assets/nyhavn-candidate.source.json",
       "bytes": 4329,
       "sha256": "91d4fe927002f456a959f2b335e0fb8d8ff268cda6cf826238dd730150c85f6e"
+    },
+    {
+      "path": "assets/polar-bardu-wolf.jpg",
+      "bytes": 263704,
+      "sha256": "b18467bdd16a26b0c0bcb8fa8ab863172c1ea4e0044a1ca752d2a85d1f8e4b28"
+    },
+    {
+      "path": "assets/polar-bardu-wolf.source.json",
+      "bytes": 3972,
+      "sha256": "ba874ea48b270ef25d74d677f4f0ef5a3b597756171a165472c48f3aa25a5d7e"
     },
     {
       "path": "assets/reine-candidate.jpg",
@@ -538,8 +568,8 @@
     },
     {
       "path": "release-manifest.json",
-      "bytes": 30733,
-      "sha256": "183792b880b2de9a72236984c4e41bd6446f4fe0529bdd155bc550f30d18afc5"
+      "bytes": 32219,
+      "sha256": "0497d0ac3f1fd1e5e14831ffeb73ef07932a39c708f233cda74fa0689ae0b3db"
     },
     {
       "path": "styles.css",
@@ -548,8 +578,8 @@
     },
     {
       "path": "sw.js",
-      "bytes": 3695,
-      "sha256": "72416c67524fbbd78ebe72ea4029a2af727cb23d1203bf292f6ee57389217914"
+      "bytes": 3754,
+      "sha256": "551acf6c3722e969d3bd1724da54a5cafc358e93b5a2d3c22205b1f4a2d28bbf"
     },
     {
       "path": "validation-data.js",
@@ -576,6 +606,7 @@
     "Deploy all listed files in one commit; do not deploy a partial set.",
     "release-inventory.json and all development/test/generator scripts are verification records and are not publish files.",
     "Excluded from publish: *.test.mjs, verify*.mjs, generate_mobile_pdf.py, add_pdf_links.swift, and unused Beijing 798/Narvik candidate assets.",
+    "remote-browser-qa.js is an external QA record and is not published.",
     "remote-browser-qa.js is an external QA record and is not published.",
     "remote-browser-qa.js is an external QA record and is not published.",
     "remote-browser-qa.js is an external QA record and is not published.",
