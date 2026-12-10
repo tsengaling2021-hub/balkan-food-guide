@@ -1,6 +1,6 @@
 {
   "release": "2026-12-09-norway-departure-scope",
-  "cache": "lofoten-next-v33-20261210",
+  "cache": "lofoten-next-v34-20261210",
   "deploymentInventory": "release-inventory.json",
   "generatedAt": "2026-12-09T18:00:00+08:00",
   "dailyWorkflows": {
@@ -22,9 +22,10 @@
     "line": "Same canonical URL; cached navigation can recover query variants; LINE native offline storage is not guaranteed.",
     "mealPlan": "All 15 days breakfast/lunch/dinner from original agency itinerary pages 8–14; self-paid and included distinguished.",
     "beijingMeals": "Five sourced candidates; D1 accommodation conditional and hours not verified; D2 published hours and estimated per-person costs, date marked.",
-    "contentGaps": "Expanded remaining attraction stories; photos and restaurant/supermarket evidence still incomplete."
+    "contentGaps": "Expanded remaining attraction stories; photos and restaurant/supermarket evidence still incomplete.",
+    "beijingTransit": "User supplied G2/G3 hotels; D2 alternative public transit routes, return by 11:00 departure, ticket sources; prior content gaps remain."
   },
-  "navigationCards": 101,
+  "navigationCards": 104,
   "days": 15,
   "lockedPalettes": {
     "beijing": [
@@ -400,7 +401,7 @@
     "path": "lofoten-15-day-mobile-guide.pdf",
     "pages": 17,
     "clickableLinks": 17,
-    "sha256": "b6fcb37990866c12ba39b96e207e04fc35638d9a6ee4169d9f4b73e37003ba78",
+    "sha256": "db0a8d4fd343d83441500188880069dcbdcbdca225acbee0d02beb9d34204d56",
     "visualInspectionRequired": true,
     "visualInspection": "v31 updated Beijing restaurants and adjusted PDF layout; final inspection pending"
   },
