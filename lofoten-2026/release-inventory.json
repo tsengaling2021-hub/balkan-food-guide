@@ -2,7 +2,7 @@
   "release": "2026-12-09-norway-departure-scope",
   "cache": "lofoten-next-v35-20261211",
   "canonicalUrl": "https://tsengaling2021-hub.github.io/balkan-food-guide/lofoten-2026/",
-  "generatedAt": "2026-12-10T16:04:06.660Z",
+  "generatedAt": "2026-12-10T16:08:08.394Z",
   "deploymentRoot": "lofoten-2026/",
   "fileCount": 71,
   "files": [
@@ -366,6 +366,7 @@
     "Deploy all listed files in one commit; do not deploy a partial set.",
     "release-inventory.json and all development/test/generator scripts are verification records and are not publish files.",
     "Excluded from publish: *.test.mjs, verify*.mjs, generate_mobile_pdf.py, add_pdf_links.swift, and unused Beijing 798/Narvik candidate assets.",
+    "remote-browser-qa.js is an external QA record and is not published.",
     "remote-browser-qa.js is an external QA record and is not published.",
     "remote-browser-qa.js is an external QA record and is not published.",
     "remote-browser-qa.js is an external QA record and is not published.",
