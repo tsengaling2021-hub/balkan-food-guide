@@ -1,6 +1,6 @@
 {
   "release": "2026-12-09-norway-departure-scope",
-  "cache": "lofoten-next-v44-20261211",
+  "cache": "lofoten-next-v45-20261211",
   "deploymentInventory": "release-inventory.json",
   "generatedAt": "2026-12-09T18:00:00+08:00",
   "dailyWorkflows": {
@@ -825,5 +825,35 @@
       "invalid date",
       "missing rate"
     ]
+  },
+  "photoReferenceLinks": {
+    "count": 6,
+    "offlinePhotos": false,
+    "entries": {
+      "10|Engelskmannsbrygga": {
+        "url": "https://riksantikvaren.no/eksempelsamling/engelskmannsbrygga-fra-tran-til-kunsthandverk/",
+        "label": "挪威文化遺產局｜建築實景與歷史"
+      },
+      "10|Kaviarfabrikken": {
+        "url": "https://kulturminnefondet.no/prosjekt/kaviarfabrikken/",
+        "label": "挪威文化遺產基金｜藝廊實景"
+      },
+      "10|Galleri Lofoten": {
+        "url": "https://visitlofoten.com/en/activity/gallery/galleri-lofoten/",
+        "label": "羅浮敦旅遊局｜藝廊實景"
+      },
+      "14|东夹道 / Dongjiadao": {
+        "url": "https://www.bjwmb.gov.cn/mljxwdj/10085976.html",
+        "label": "北京文明網｜白塔寺東夾道實景"
+      },
+      "14|宫门口东岔 / Gongmenkou Dongcha": {
+        "url": "https://item.btime.com/f7mcdrmgbqq9p8bdqq34hhakqqe",
+        "label": "北京時間｜胡同整修前後實景"
+      },
+      "2|天竺鎮公園 / Tianzhu Town Park": {
+        "url": "https://yllhj.beijing.gov.cn/ggfw/bjsggml/sqgy/syq/202206/t20220615_2740836.shtml",
+        "label": "北京市園林綠化局｜公園實景"
+      }
+    }
   }
 }

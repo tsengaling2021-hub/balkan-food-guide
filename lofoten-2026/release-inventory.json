@@ -1,15 +1,15 @@
 {
   "release": "2026-12-09-norway-departure-scope",
-  "cache": "lofoten-next-v44-20261211",
+  "cache": "lofoten-next-v45-20261211",
   "canonicalUrl": "https://tsengaling2021-hub.github.io/balkan-food-guide/lofoten-2026/",
-  "generatedAt": "2026-12-11T04:11:54.797Z",
+  "generatedAt": "2026-12-11T11:39:28.996Z",
   "deploymentRoot": "lofoten-2026/",
   "fileCount": 129,
   "files": [
     {
       "path": "app.js",
-      "bytes": 69702,
-      "sha256": "acb5dbd57e8fb0934e19f6379ab2106596a7ba647e2458af97a2afc8ec8c73f0"
+      "bytes": 70971,
+      "sha256": "a9fbcb073b3519acad07e4fe1b8d00687863a23329dcc385b3ef43d6833f6813"
     },
     {
       "path": "assets/a-fishing-village.jpg",
@@ -618,8 +618,8 @@
     },
     {
       "path": "release-manifest.json",
-      "bytes": 34984,
-      "sha256": "6cd0c6b2e0045aaa416ffc97b68f71b0a9f8321aa069dc19da55b1a7d4c634b5"
+      "bytes": 36217,
+      "sha256": "7e6034d6e1af2cb250ed42ca868120d077c5f18cbb1ad263544deaf8a52ae664"
     },
     {
       "path": "styles.css",
@@ -629,7 +629,7 @@
     {
       "path": "sw.js",
       "bytes": 3855,
-      "sha256": "a613ba191be09de385effc19f1fca01e7e8852cc9939bb21cdcaf7589703689d"
+      "sha256": "c527e92c90575b27ba21c1f4e41c97f7ea1dcf3b7c2ab42c44c5e4dc1366e5c9"
     },
     {
       "path": "validation-data.js",
@@ -656,6 +656,7 @@
     "Deploy all listed files in one commit; do not deploy a partial set.",
     "release-inventory.json and all development/test/generator scripts are verification records and are not publish files.",
     "Excluded from publish: *.test.mjs, verify*.mjs, generate_mobile_pdf.py, add_pdf_links.swift, and unused Beijing 798/Narvik candidate assets.",
+    "remote-browser-qa.js is an external QA record and is not published.",
     "remote-browser-qa.js is an external QA record and is not published.",
     "remote-browser-qa.js is an external QA record and is not published.",
     "remote-browser-qa.js is an external QA record and is not published.",
