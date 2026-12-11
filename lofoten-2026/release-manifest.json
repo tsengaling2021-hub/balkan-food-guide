@@ -1,6 +1,6 @@
 {
   "release": "2026-12-09-norway-departure-scope",
-  "cache": "lofoten-next-v43-20261211",
+  "cache": "lofoten-next-v44-20261211",
   "deploymentInventory": "release-inventory.json",
   "generatedAt": "2026-12-09T18:00:00+08:00",
   "dailyWorkflows": {
@@ -56,7 +56,7 @@
     ]
   },
   "photos": {
-    "cachedVerified": 45,
+    "cachedVerified": 46,
     "status": "partial",
     "assets": [
       {
@@ -617,6 +617,18 @@
         "license": "CC0",
         "sourcePage": "https://commons.wikimedia.org/wiki/File:Svolv%C3%A6r_Torget_et_Kongstindan.jpg",
         "sha256": "ceb65db85e8ecaef2e7483aa8bba3951ec9312d16bf8db63800fdcb9c4428438"
+      },
+      {
+        "days": [
+          14
+        ],
+        "subject": "Hong'en Temple (20220729144633)",
+        "path": "assets/beijing-hongen.jpg",
+        "sourceRecord": "assets/beijing-hongen.source.json",
+        "creator": "N509FZ",
+        "license": "CC BY-SA 4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Hong%27en_Temple_(20220729144633).jpg",
+        "sha256": "40bdb95d9d62f1c08d948e3a9085d5966a63acb7b915ff0799ef6e1acd0458bb"
       }
     ],
     "excluded": [
