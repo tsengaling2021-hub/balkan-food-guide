@@ -855,5 +855,92 @@
         "label": "北京市園林綠化局｜公園實景"
       }
     }
+  },
+  "illustrations": {
+    "count": 9,
+    "independentLikenessVerified": false,
+    "matches": {
+      "14|宝钞胡同 / Baochao Hutong": {
+        "path": "illustration-baochao.webp",
+        "alt": "宝钞胡同 / Baochao Hutong 參考彩繪",
+        "title": "宝钞胡同 / Baochao Hutong",
+        "width": 1200,
+        "height": 900,
+        "source": "",
+        "note": "使用者指定參考彩繪；非實景照片，未獨立量化相似度。"
+      },
+      "2|天竺鎮公園 / Tianzhu Town Park": {
+        "path": "illustration-tianzhu.webp",
+        "alt": "天竺鎮公園 / Tianzhu Town Park 參考彩繪",
+        "title": "天竺鎮公園 / Tianzhu Town Park",
+        "width": 1200,
+        "height": 900,
+        "source": "https://yllhj.beijing.gov.cn/ggfw/bjsggml/sqgy/syq/202206/t20220615_2740836.shtml",
+        "note": "使用者指定參考彩繪；非實景照片，未獨立量化相似度。"
+      },
+      "14|宫门口东岔 / Gongmenkou Dongcha": {
+        "path": "illustration-gongmenkou.webp",
+        "alt": "宫门口东岔 / Gongmenkou Dongcha 參考彩繪",
+        "title": "宫门口东岔 / Gongmenkou Dongcha",
+        "width": 700,
+        "height": 704,
+        "source": "https://item.btime.com/f7mcdrmgbqq9p8bdqq34hhakqqe",
+        "note": "使用者指定參考彩繪；非實景照片，未獨立量化相似度。"
+      },
+      "14|东夹道 / Dongjiadao": {
+        "path": "illustration-dongjiadao.webp",
+        "alt": "东夹道 / Dongjiadao 參考彩繪",
+        "title": "东夹道 / Dongjiadao",
+        "width": 700,
+        "height": 704,
+        "source": "https://www.bjwmb.gov.cn/mljxwdj/10085976.html",
+        "note": "使用者指定參考彩繪；非實景照片，未獨立量化相似度。"
+      },
+      "14|安平巷 / Anpingxiang": {
+        "path": "illustration-anpingxiang.webp",
+        "alt": "安平巷 / Anpingxiang 參考彩繪",
+        "title": "安平巷 / Anpingxiang",
+        "width": 700,
+        "height": 704,
+        "source": "",
+        "note": "使用者指定參考彩繪；非實景照片，未獨立量化相似度。"
+      },
+      "8|Gunnar Berg Gallery": {
+        "path": "illustration-gunnar-berg.webp",
+        "alt": "Gunnar Berg Gallery 參考彩繪",
+        "title": "Gunnar Berg Gallery",
+        "width": 1200,
+        "height": 900,
+        "source": "",
+        "note": "使用者指定參考彩繪；非實景照片，未獨立量化相似度。"
+      },
+      "10|Engelskmannsbrygga": {
+        "path": "illustration-engelskmannsbrygga.webp",
+        "alt": "Engelskmannsbrygga 參考彩繪",
+        "title": "Engelskmannsbrygga",
+        "width": 1200,
+        "height": 900,
+        "source": "https://riksantikvaren.no/eksempelsamling/engelskmannsbrygga-fra-tran-til-kunsthandverk/",
+        "note": "使用者指定參考彩繪；非實景照片，未獨立量化相似度。"
+      },
+      "10|Galleri Lofoten": {
+        "path": "illustration-galleri-lofoten.webp",
+        "alt": "Galleri Lofoten 參考彩繪",
+        "title": "Galleri Lofoten",
+        "width": 1200,
+        "height": 900,
+        "source": "https://visitlofoten.com/en/activity/gallery/galleri-lofoten/",
+        "note": "使用者指定參考彩繪；非實景照片，未獨立量化相似度。"
+      },
+      "10|Kaviarfabrikken": {
+        "path": "illustration-kaviarfabrikken.webp",
+        "alt": "Kaviarfabrikken 參考彩繪",
+        "title": "Kaviarfabrikken",
+        "width": 1200,
+        "height": 900,
+        "source": "https://kulturminnefondet.no/prosjekt/kaviarfabrikken/",
+        "note": "使用者指定參考彩繪；非實景照片，未獨立量化相似度。"
+      }
+    }
   }
 }

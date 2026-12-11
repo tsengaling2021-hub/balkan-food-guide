@@ -1,15 +1,15 @@
 {
   "release": "2026-12-09-norway-departure-scope",
-  "cache": "lofoten-next-v45-20261211",
+  "cache": "lofoten-next-v46-20261211",
   "canonicalUrl": "https://tsengaling2021-hub.github.io/balkan-food-guide/lofoten-2026/",
-  "generatedAt": "2026-12-11T11:39:28.996Z",
+  "generatedAt": "2026-12-11T15:38:30.876Z",
   "deploymentRoot": "lofoten-2026/",
-  "fileCount": 129,
+  "fileCount": 138,
   "files": [
     {
       "path": "app.js",
-      "bytes": 70971,
-      "sha256": "a9fbcb073b3519acad07e4fe1b8d00687863a23329dcc385b3ef43d6833f6813"
+      "bytes": 74465,
+      "sha256": "b701bf2b741d45fc06be297fc3064df3e731724f88f7879f555f2c4d3f1b407d"
     },
     {
       "path": "assets/a-fishing-village.jpg",
@@ -230,6 +230,51 @@
       "path": "assets/henningsvaer-candidate.source.json",
       "bytes": 3478,
       "sha256": "0723d5b40f5f1e92c2aefc95c643fd86612c3ac52b71965c09e66c86bee72680"
+    },
+    {
+      "path": "assets/illustration-anpingxiang.webp",
+      "bytes": 257526,
+      "sha256": "6cd266f1b5a7eaee39efdf9f9137cb939f77773683c629c45015806a4ed9e676"
+    },
+    {
+      "path": "assets/illustration-baochao.webp",
+      "bytes": 421272,
+      "sha256": "e7fa16a25799c2040048bdfe5d257b68d328cd2d43b0939ac0a18a27bb1ee34f"
+    },
+    {
+      "path": "assets/illustration-dongjiadao.webp",
+      "bytes": 238050,
+      "sha256": "c4470c4bcc4e2e3a39b96b7b4e4bb9a5d5f6bb4787a9444d16b86852e1b05cff"
+    },
+    {
+      "path": "assets/illustration-engelskmannsbrygga.webp",
+      "bytes": 378822,
+      "sha256": "6ca904af29f41ac5ff3ef5679544d61109ebc7d5fcf54791bdd6bfc5b05d7b13"
+    },
+    {
+      "path": "assets/illustration-galleri-lofoten.webp",
+      "bytes": 380666,
+      "sha256": "ea41f4f81128b358b5e2881e47ba77319e609f72c85bfc9131132a3239635ea6"
+    },
+    {
+      "path": "assets/illustration-gongmenkou.webp",
+      "bytes": 255202,
+      "sha256": "d462f83fab16b3050c87b3342f91efd4777f6622b32ffcd7c3d71d941cb810e9"
+    },
+    {
+      "path": "assets/illustration-gunnar-berg.webp",
+      "bytes": 394114,
+      "sha256": "dc4c6116751131d18bf30fc96df9b19abc1ec4eaf99833744a4f0036ca187de7"
+    },
+    {
+      "path": "assets/illustration-kaviarfabrikken.webp",
+      "bytes": 363668,
+      "sha256": "d8f1e60b861d96bbe29ab4e9f7695b3ab324549c599ac2e8b82ad113c467a880"
+    },
+    {
+      "path": "assets/illustration-tianzhu.webp",
+      "bytes": 440058,
+      "sha256": "dc9c2c43740fd29c637d9170cb8c87bb8d7bb9ccb7d271d82e9acde74d340a95"
     },
     {
       "path": "assets/lofotr-exterior.jpg",
@@ -618,8 +663,8 @@
     },
     {
       "path": "release-manifest.json",
-      "bytes": 36217,
-      "sha256": "7e6034d6e1af2cb250ed42ca868120d077c5f18cbb1ad263544deaf8a52ae664"
+      "bytes": 39930,
+      "sha256": "be686c15cf1aef9f495ad8dfdf6f41364031237a7173418024084ac1b31ff47e"
     },
     {
       "path": "styles.css",
@@ -628,8 +673,8 @@
     },
     {
       "path": "sw.js",
-      "bytes": 3855,
-      "sha256": "c527e92c90575b27ba21c1f4e41c97f7ea1dcf3b7c2ab42c44c5e4dc1366e5c9"
+      "bytes": 4229,
+      "sha256": "dcd2c1fcccd675cfb21bb2b884848519d7688195264b5552cf52f32d7c5b32d5"
     },
     {
       "path": "validation-data.js",
@@ -656,6 +701,7 @@
     "Deploy all listed files in one commit; do not deploy a partial set.",
     "release-inventory.json and all development/test/generator scripts are verification records and are not publish files.",
     "Excluded from publish: *.test.mjs, verify*.mjs, generate_mobile_pdf.py, add_pdf_links.swift, and unused Beijing 798/Narvik candidate assets.",
+    "remote-browser-qa.js is an external QA record and is not published.",
     "remote-browser-qa.js is an external QA record and is not published.",
     "remote-browser-qa.js is an external QA record and is not published.",
     "remote-browser-qa.js is an external QA record and is not published.",
