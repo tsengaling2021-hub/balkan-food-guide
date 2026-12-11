@@ -1,8 +1,8 @@
 {
   "release": "2026-12-09-norway-departure-scope",
-  "cache": "lofoten-next-v46-20261211",
+  "cache": "lofoten-next-v47-20261211",
   "canonicalUrl": "https://tsengaling2021-hub.github.io/balkan-food-guide/lofoten-2026/",
-  "generatedAt": "2026-12-11T15:38:30.876Z",
+  "generatedAt": "2026-12-11T15:44:05.293Z",
   "deploymentRoot": "lofoten-2026/",
   "fileCount": 138,
   "files": [
@@ -528,78 +528,78 @@
     },
     {
       "path": "day-1.html",
-      "bytes": 1822,
-      "sha256": "bb277e4e9dbd59244e1c422a41d860250ab9239146a72e8138a5cd067ed57f54"
+      "bytes": 2776,
+      "sha256": "b5495de597ed7a634c16d23e972b21ec0f7925fc0539b8a4b6a16da7aab4b7a4"
     },
     {
       "path": "day-10.html",
-      "bytes": 1822,
-      "sha256": "bb277e4e9dbd59244e1c422a41d860250ab9239146a72e8138a5cd067ed57f54"
+      "bytes": 2776,
+      "sha256": "b5495de597ed7a634c16d23e972b21ec0f7925fc0539b8a4b6a16da7aab4b7a4"
     },
     {
       "path": "day-11.html",
-      "bytes": 1822,
-      "sha256": "bb277e4e9dbd59244e1c422a41d860250ab9239146a72e8138a5cd067ed57f54"
+      "bytes": 2776,
+      "sha256": "b5495de597ed7a634c16d23e972b21ec0f7925fc0539b8a4b6a16da7aab4b7a4"
     },
     {
       "path": "day-12.html",
-      "bytes": 1822,
-      "sha256": "bb277e4e9dbd59244e1c422a41d860250ab9239146a72e8138a5cd067ed57f54"
+      "bytes": 2776,
+      "sha256": "b5495de597ed7a634c16d23e972b21ec0f7925fc0539b8a4b6a16da7aab4b7a4"
     },
     {
       "path": "day-13.html",
-      "bytes": 1822,
-      "sha256": "bb277e4e9dbd59244e1c422a41d860250ab9239146a72e8138a5cd067ed57f54"
+      "bytes": 2776,
+      "sha256": "b5495de597ed7a634c16d23e972b21ec0f7925fc0539b8a4b6a16da7aab4b7a4"
     },
     {
       "path": "day-14.html",
-      "bytes": 1822,
-      "sha256": "bb277e4e9dbd59244e1c422a41d860250ab9239146a72e8138a5cd067ed57f54"
+      "bytes": 2776,
+      "sha256": "b5495de597ed7a634c16d23e972b21ec0f7925fc0539b8a4b6a16da7aab4b7a4"
     },
     {
       "path": "day-15.html",
-      "bytes": 1822,
-      "sha256": "bb277e4e9dbd59244e1c422a41d860250ab9239146a72e8138a5cd067ed57f54"
+      "bytes": 2776,
+      "sha256": "b5495de597ed7a634c16d23e972b21ec0f7925fc0539b8a4b6a16da7aab4b7a4"
     },
     {
       "path": "day-2.html",
-      "bytes": 1822,
-      "sha256": "bb277e4e9dbd59244e1c422a41d860250ab9239146a72e8138a5cd067ed57f54"
+      "bytes": 2776,
+      "sha256": "b5495de597ed7a634c16d23e972b21ec0f7925fc0539b8a4b6a16da7aab4b7a4"
     },
     {
       "path": "day-3.html",
-      "bytes": 1822,
-      "sha256": "bb277e4e9dbd59244e1c422a41d860250ab9239146a72e8138a5cd067ed57f54"
+      "bytes": 2776,
+      "sha256": "b5495de597ed7a634c16d23e972b21ec0f7925fc0539b8a4b6a16da7aab4b7a4"
     },
     {
       "path": "day-4.html",
-      "bytes": 1822,
-      "sha256": "bb277e4e9dbd59244e1c422a41d860250ab9239146a72e8138a5cd067ed57f54"
+      "bytes": 2776,
+      "sha256": "b5495de597ed7a634c16d23e972b21ec0f7925fc0539b8a4b6a16da7aab4b7a4"
     },
     {
       "path": "day-5.html",
-      "bytes": 1822,
-      "sha256": "bb277e4e9dbd59244e1c422a41d860250ab9239146a72e8138a5cd067ed57f54"
+      "bytes": 2776,
+      "sha256": "b5495de597ed7a634c16d23e972b21ec0f7925fc0539b8a4b6a16da7aab4b7a4"
     },
     {
       "path": "day-6.html",
-      "bytes": 1822,
-      "sha256": "bb277e4e9dbd59244e1c422a41d860250ab9239146a72e8138a5cd067ed57f54"
+      "bytes": 2776,
+      "sha256": "b5495de597ed7a634c16d23e972b21ec0f7925fc0539b8a4b6a16da7aab4b7a4"
     },
     {
       "path": "day-7.html",
-      "bytes": 1822,
-      "sha256": "bb277e4e9dbd59244e1c422a41d860250ab9239146a72e8138a5cd067ed57f54"
+      "bytes": 2776,
+      "sha256": "b5495de597ed7a634c16d23e972b21ec0f7925fc0539b8a4b6a16da7aab4b7a4"
     },
     {
       "path": "day-8.html",
-      "bytes": 1822,
-      "sha256": "bb277e4e9dbd59244e1c422a41d860250ab9239146a72e8138a5cd067ed57f54"
+      "bytes": 2776,
+      "sha256": "b5495de597ed7a634c16d23e972b21ec0f7925fc0539b8a4b6a16da7aab4b7a4"
     },
     {
       "path": "day-9.html",
-      "bytes": 1822,
-      "sha256": "bb277e4e9dbd59244e1c422a41d860250ab9239146a72e8138a5cd067ed57f54"
+      "bytes": 2776,
+      "sha256": "b5495de597ed7a634c16d23e972b21ec0f7925fc0539b8a4b6a16da7aab4b7a4"
     },
     {
       "path": "external-acquisition-manifest.json",
@@ -618,8 +618,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 1822,
-      "sha256": "bb277e4e9dbd59244e1c422a41d860250ab9239146a72e8138a5cd067ed57f54"
+      "bytes": 2776,
+      "sha256": "b5495de597ed7a634c16d23e972b21ec0f7925fc0539b8a4b6a16da7aab4b7a4"
     },
     {
       "path": "lofoten-15-day-mobile-guide.pdf",
@@ -673,8 +673,8 @@
     },
     {
       "path": "sw.js",
-      "bytes": 4229,
-      "sha256": "dcd2c1fcccd675cfb21bb2b884848519d7688195264b5552cf52f32d7c5b32d5"
+      "bytes": 4479,
+      "sha256": "d3353ea29d5a822335812ff66306aba01bed08d0939f2ac8a3549096362fe800"
     },
     {
       "path": "validation-data.js",
@@ -701,6 +701,7 @@
     "Deploy all listed files in one commit; do not deploy a partial set.",
     "release-inventory.json and all development/test/generator scripts are verification records and are not publish files.",
     "Excluded from publish: *.test.mjs, verify*.mjs, generate_mobile_pdf.py, add_pdf_links.swift, and unused Beijing 798/Narvik candidate assets.",
+    "remote-browser-qa.js is an external QA record and is not published.",
     "remote-browser-qa.js is an external QA record and is not published.",
     "remote-browser-qa.js is an external QA record and is not published.",
     "remote-browser-qa.js is an external QA record and is not published.",
