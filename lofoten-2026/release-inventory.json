@@ -1,15 +1,15 @@
 {
   "release": "2026-12-09-norway-departure-scope",
-  "cache": "lofoten-next-v41-20261211",
+  "cache": "lofoten-next-v42-20261211",
   "canonicalUrl": "https://tsengaling2021-hub.github.io/balkan-food-guide/lofoten-2026/",
-  "generatedAt": "2026-12-10T23:53:08.873Z",
+  "generatedAt": "2026-12-11T02:41:55.341Z",
   "deploymentRoot": "lofoten-2026/",
-  "fileCount": 119,
+  "fileCount": 121,
   "files": [
     {
       "path": "app.js",
-      "bytes": 66082,
-      "sha256": "fbbc856faeeec2b281d8ff5f7f6f39da21659f88402f4dcb5a627bb1088fbf8a"
+      "bytes": 66673,
+      "sha256": "d8d1922a6354b109a160f9d30c7974a377f6b6ccc12d7bf63efe97a31311340a"
     },
     {
       "path": "assets/a-fishing-village.jpg",
@@ -90,6 +90,16 @@
       "path": "assets/beijing-princegong.source.json",
       "bytes": 10671,
       "sha256": "55d3c6c5049d7214e28414f38a832f59b5827643fbcdb92fe60a0afff154ec42"
+    },
+    {
+      "path": "assets/beijing-wudaoying.jpg",
+      "bytes": 197679,
+      "sha256": "86917f5ef19041044dc145b209b952cf42d89ccafd033038f1e66ef8f87e3547"
+    },
+    {
+      "path": "assets/beijing-wudaoying.source.json",
+      "bytes": 3974,
+      "sha256": "70c39d57493479224d6035da486f290d88afdea43b5cd1d3230e6db74a17c763"
     },
     {
       "path": "assets/copenhagen-amalienborg.jpg",
@@ -568,8 +578,8 @@
     },
     {
       "path": "release-manifest.json",
-      "bytes": 32219,
-      "sha256": "0497d0ac3f1fd1e5e14831ffeb73ef07932a39c708f233cda74fa0689ae0b3db"
+      "bytes": 32694,
+      "sha256": "98d756c6b334d79057725321613ce603834c417835fd0cffd92a0d304cba5a83"
     },
     {
       "path": "styles.css",
@@ -578,8 +588,8 @@
     },
     {
       "path": "sw.js",
-      "bytes": 3754,
-      "sha256": "551acf6c3722e969d3bd1724da54a5cafc358e93b5a2d3c22205b1f4a2d28bbf"
+      "bytes": 3774,
+      "sha256": "31bd9b2ee29d79f7138ac9fdc7d6d17ff2c1c20453c60e4910c209d94d1dac53"
     },
     {
       "path": "validation-data.js",
@@ -606,6 +616,7 @@
     "Deploy all listed files in one commit; do not deploy a partial set.",
     "release-inventory.json and all development/test/generator scripts are verification records and are not publish files.",
     "Excluded from publish: *.test.mjs, verify*.mjs, generate_mobile_pdf.py, add_pdf_links.swift, and unused Beijing 798/Narvik candidate assets.",
+    "remote-browser-qa.js is an external QA record and is not published.",
     "remote-browser-qa.js is an external QA record and is not published.",
     "remote-browser-qa.js is an external QA record and is not published.",
     "remote-browser-qa.js is an external QA record and is not published.",

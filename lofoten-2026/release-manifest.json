@@ -1,6 +1,6 @@
 {
   "release": "2026-12-09-norway-departure-scope",
-  "cache": "lofoten-next-v41-20261211",
+  "cache": "lofoten-next-v42-20261211",
   "deploymentInventory": "release-inventory.json",
   "generatedAt": "2026-12-09T18:00:00+08:00",
   "dailyWorkflows": {
@@ -56,7 +56,7 @@
     ]
   },
   "photos": {
-    "cachedVerified": 41,
+    "cachedVerified": 42,
     "status": "partial",
     "assets": [
       {
@@ -569,6 +569,18 @@
         "license": "CC BY-SA 2.5",
         "sourcePage": "https://commons.wikimedia.org/wiki/File:Canis_lupus-Wolf-Polar_Park_Norway-Bardu.jpg",
         "sha256": "b18467bdd16a26b0c0bcb8fa8ab863172c1ea4e0044a1ca752d2a85d1f8e4b28"
+      },
+      {
+        "days": [
+          2
+        ],
+        "subject": "Beijing hutong Wudaoying 3",
+        "path": "assets/beijing-wudaoying.jpg",
+        "sourceRecord": "assets/beijing-wudaoying.source.json",
+        "creator": "Andrzej Otrębski",
+        "license": "CC BY-SA 4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Beijing_hutong_Wudaoying_3.jpg",
+        "sha256": "86917f5ef19041044dc145b209b952cf42d89ccafd033038f1e66ef8f87e3547"
       }
     ],
     "excluded": [
