@@ -1,15 +1,15 @@
 {
   "release": "2026-12-09-norway-departure-scope",
-  "cache": "lofoten-next-v42-20261211",
+  "cache": "lofoten-next-v43-20261211",
   "canonicalUrl": "https://tsengaling2021-hub.github.io/balkan-food-guide/lofoten-2026/",
-  "generatedAt": "2026-12-11T02:41:55.341Z",
+  "generatedAt": "2026-12-11T02:47:41.613Z",
   "deploymentRoot": "lofoten-2026/",
-  "fileCount": 121,
+  "fileCount": 127,
   "files": [
     {
       "path": "app.js",
-      "bytes": 66673,
-      "sha256": "d8d1922a6354b109a160f9d30c7974a377f6b6ccc12d7bf63efe97a31311340a"
+      "bytes": 69072,
+      "sha256": "1cca5e5584467bbf1090455eb6610fb97251af7ccc42652b41d105046b653b85"
     },
     {
       "path": "assets/a-fishing-village.jpg",
@@ -140,6 +140,16 @@
       "path": "assets/copenhagen-gefion.source.json",
       "bytes": 4212,
       "sha256": "936fcb269d77cc6b401408e6c8d12c2a015d130f537e7052a5f62139c4a6831d"
+    },
+    {
+      "path": "assets/copenhagen-mermaid-context.jpg",
+      "bytes": 207717,
+      "sha256": "3425ac947b6e2d4720940c2c6522246c015ea24a644afcfb01e5d00c6ce41e64"
+    },
+    {
+      "path": "assets/copenhagen-mermaid-context.source.json",
+      "bytes": 4450,
+      "sha256": "5ce38bcd64eee9a98eb2d9549cb492f04ff8644d3c05679722447a62ad4ccbc2"
     },
     {
       "path": "assets/ditan-altar.jpg",
@@ -320,6 +330,26 @@
       "path": "assets/sundsvall-stonecity.source.json",
       "bytes": 3556,
       "sha256": "bd5fb6fa6fe2d391912dba9fc84ec788073b8fcdfc1629ef45cd5d283fbd2f87"
+    },
+    {
+      "path": "assets/svinoya-dagfinn.jpg",
+      "bytes": 119699,
+      "sha256": "970da72f39ec4f8a9e25ae2b95150c9578c92526c90c3ef3c2ca9427163ee28b"
+    },
+    {
+      "path": "assets/svinoya-dagfinn.source.json",
+      "bytes": 6138,
+      "sha256": "b89eebbb592a319bdbafd2b311bf8c34c2e980e724ee1a2314fb44172b5baec8"
+    },
+    {
+      "path": "assets/svinoya-torget.jpg",
+      "bytes": 178505,
+      "sha256": "ceb65db85e8ecaef2e7483aa8bba3951ec9312d16bf8db63800fdcb9c4428438"
+    },
+    {
+      "path": "assets/svinoya-torget.source.json",
+      "bytes": 4394,
+      "sha256": "7d325e0ab99f732ae20521d95f3b5dfb4e58962b92b66809e33db8dda04a9edc"
     },
     {
       "path": "assets/svinoya-view.jpg",
@@ -578,8 +608,8 @@
     },
     {
       "path": "release-manifest.json",
-      "bytes": 32694,
-      "sha256": "98d756c6b334d79057725321613ce603834c417835fd0cffd92a0d304cba5a83"
+      "bytes": 34513,
+      "sha256": "c58add9f969c2baae30aba3af774d398544e7ca283826b4f4a9f3cc7901c6090"
     },
     {
       "path": "styles.css",
@@ -588,8 +618,8 @@
     },
     {
       "path": "sw.js",
-      "bytes": 3774,
-      "sha256": "31bd9b2ee29d79f7138ac9fdc7d6d17ff2c1c20453c60e4910c209d94d1dac53"
+      "bytes": 3838,
+      "sha256": "09e61aeda7692f0aab983d1707222f6ecb60d990da1d9ecb920784a5492173cb"
     },
     {
       "path": "validation-data.js",
@@ -616,6 +646,7 @@
     "Deploy all listed files in one commit; do not deploy a partial set.",
     "release-inventory.json and all development/test/generator scripts are verification records and are not publish files.",
     "Excluded from publish: *.test.mjs, verify*.mjs, generate_mobile_pdf.py, add_pdf_links.swift, and unused Beijing 798/Narvik candidate assets.",
+    "remote-browser-qa.js is an external QA record and is not published.",
     "remote-browser-qa.js is an external QA record and is not published.",
     "remote-browser-qa.js is an external QA record and is not published.",
     "remote-browser-qa.js is an external QA record and is not published.",

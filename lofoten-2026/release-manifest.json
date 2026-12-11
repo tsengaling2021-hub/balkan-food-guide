@@ -1,6 +1,6 @@
 {
   "release": "2026-12-09-norway-departure-scope",
-  "cache": "lofoten-next-v42-20261211",
+  "cache": "lofoten-next-v43-20261211",
   "deploymentInventory": "release-inventory.json",
   "generatedAt": "2026-12-09T18:00:00+08:00",
   "dailyWorkflows": {
@@ -56,7 +56,7 @@
     ]
   },
   "photos": {
-    "cachedVerified": 42,
+    "cachedVerified": 45,
     "status": "partial",
     "assets": [
       {
@@ -581,6 +581,42 @@
         "license": "CC BY-SA 4.0",
         "sourcePage": "https://commons.wikimedia.org/wiki/File:Beijing_hutong_Wudaoying_3.jpg",
         "sha256": "86917f5ef19041044dc145b209b952cf42d89ccafd033038f1e66ef8f87e3547"
+      },
+      {
+        "days": [
+          13
+        ],
+        "subject": "People watching the little mermaid",
+        "path": "assets/copenhagen-mermaid-context.jpg",
+        "sourceRecord": "assets/copenhagen-mermaid-context.source.json",
+        "creator": "Olivier Bruchez",
+        "license": "CC BY-SA 2.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:People_watching_the_little_mermaid.jpg",
+        "sha256": "3425ac947b6e2d4720940c2c6522246c015ea24a644afcfb01e5d00c6ce41e64"
+      },
+      {
+        "days": [
+          8
+        ],
+        "subject": "Havneparken, O.J. Kaarbøs gate, Fiskergata, Lofoten, Norway. , Jens Steffensen (1891-1961) statue, Dagfinn Bakke galleri, Fast Hotel, Aurora bar, Krigsminnemuseum, etc. Distorted iPhone panorama 2019-05-08 IMG 8474",
+        "path": "assets/svinoya-dagfinn.jpg",
+        "sourceRecord": "assets/svinoya-dagfinn.source.json",
+        "creator": "Wolfmann",
+        "license": "CC BY-SA 4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Havneparken,_O.J._Kaarb%C3%B8s_gate,_Fiskergata,_Lofoten,_Norway._,_Jens_Steffensen_(1891-1961)_statue,_Dagfinn_Bakke_galleri,_Fast_Hotel,_Aurora_bar,_Krigsminnemuseum,_etc._Distorted_iPhone_panorama_2019-05-08_IMG_8474.jpg",
+        "sha256": "970da72f39ec4f8a9e25ae2b95150c9578c92526c90c3ef3c2ca9427163ee28b"
+      },
+      {
+        "days": [
+          8
+        ],
+        "subject": "Svolvær Torget et Kongstindan",
+        "path": "assets/svinoya-torget.jpg",
+        "sourceRecord": "assets/svinoya-torget.source.json",
+        "creator": "Patrice78500",
+        "license": "CC0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Svolv%C3%A6r_Torget_et_Kongstindan.jpg",
+        "sha256": "ceb65db85e8ecaef2e7483aa8bba3951ec9312d16bf8db63800fdcb9c4428438"
       }
     ],
     "excluded": [
