@@ -1,15 +1,15 @@
 {
   "release": "2026-12-09-norway-departure-scope",
-  "cache": "lofoten-next-v47-20261211",
+  "cache": "lofoten-next-v48-20261212",
   "canonicalUrl": "https://tsengaling2021-hub.github.io/balkan-food-guide/lofoten-2026/",
-  "generatedAt": "2026-12-11T15:44:05.293Z",
+  "generatedAt": "2026-12-12T14:58:07.866712+00:00",
   "deploymentRoot": "lofoten-2026/",
   "fileCount": 138,
   "files": [
     {
       "path": "app.js",
-      "bytes": 74465,
-      "sha256": "b701bf2b741d45fc06be297fc3064df3e731724f88f7879f555f2c4d3f1b407d"
+      "bytes": 74827,
+      "sha256": "9e62493b2ff23f19826995916d1619b864b2f297c54642446961aad7c5c1ceb6"
     },
     {
       "path": "assets/a-fishing-village.jpg",
@@ -529,77 +529,77 @@
     {
       "path": "day-1.html",
       "bytes": 2776,
-      "sha256": "b5495de597ed7a634c16d23e972b21ec0f7925fc0539b8a4b6a16da7aab4b7a4"
+      "sha256": "877c2c910d3b6b4bad053ef3d7cd3cae0a1a4c7884358ac8749dd4034edddbaf"
     },
     {
       "path": "day-10.html",
       "bytes": 2776,
-      "sha256": "b5495de597ed7a634c16d23e972b21ec0f7925fc0539b8a4b6a16da7aab4b7a4"
+      "sha256": "877c2c910d3b6b4bad053ef3d7cd3cae0a1a4c7884358ac8749dd4034edddbaf"
     },
     {
       "path": "day-11.html",
       "bytes": 2776,
-      "sha256": "b5495de597ed7a634c16d23e972b21ec0f7925fc0539b8a4b6a16da7aab4b7a4"
+      "sha256": "877c2c910d3b6b4bad053ef3d7cd3cae0a1a4c7884358ac8749dd4034edddbaf"
     },
     {
       "path": "day-12.html",
       "bytes": 2776,
-      "sha256": "b5495de597ed7a634c16d23e972b21ec0f7925fc0539b8a4b6a16da7aab4b7a4"
+      "sha256": "877c2c910d3b6b4bad053ef3d7cd3cae0a1a4c7884358ac8749dd4034edddbaf"
     },
     {
       "path": "day-13.html",
       "bytes": 2776,
-      "sha256": "b5495de597ed7a634c16d23e972b21ec0f7925fc0539b8a4b6a16da7aab4b7a4"
+      "sha256": "877c2c910d3b6b4bad053ef3d7cd3cae0a1a4c7884358ac8749dd4034edddbaf"
     },
     {
       "path": "day-14.html",
       "bytes": 2776,
-      "sha256": "b5495de597ed7a634c16d23e972b21ec0f7925fc0539b8a4b6a16da7aab4b7a4"
+      "sha256": "877c2c910d3b6b4bad053ef3d7cd3cae0a1a4c7884358ac8749dd4034edddbaf"
     },
     {
       "path": "day-15.html",
       "bytes": 2776,
-      "sha256": "b5495de597ed7a634c16d23e972b21ec0f7925fc0539b8a4b6a16da7aab4b7a4"
+      "sha256": "877c2c910d3b6b4bad053ef3d7cd3cae0a1a4c7884358ac8749dd4034edddbaf"
     },
     {
       "path": "day-2.html",
       "bytes": 2776,
-      "sha256": "b5495de597ed7a634c16d23e972b21ec0f7925fc0539b8a4b6a16da7aab4b7a4"
+      "sha256": "877c2c910d3b6b4bad053ef3d7cd3cae0a1a4c7884358ac8749dd4034edddbaf"
     },
     {
       "path": "day-3.html",
       "bytes": 2776,
-      "sha256": "b5495de597ed7a634c16d23e972b21ec0f7925fc0539b8a4b6a16da7aab4b7a4"
+      "sha256": "877c2c910d3b6b4bad053ef3d7cd3cae0a1a4c7884358ac8749dd4034edddbaf"
     },
     {
       "path": "day-4.html",
       "bytes": 2776,
-      "sha256": "b5495de597ed7a634c16d23e972b21ec0f7925fc0539b8a4b6a16da7aab4b7a4"
+      "sha256": "877c2c910d3b6b4bad053ef3d7cd3cae0a1a4c7884358ac8749dd4034edddbaf"
     },
     {
       "path": "day-5.html",
       "bytes": 2776,
-      "sha256": "b5495de597ed7a634c16d23e972b21ec0f7925fc0539b8a4b6a16da7aab4b7a4"
+      "sha256": "877c2c910d3b6b4bad053ef3d7cd3cae0a1a4c7884358ac8749dd4034edddbaf"
     },
     {
       "path": "day-6.html",
       "bytes": 2776,
-      "sha256": "b5495de597ed7a634c16d23e972b21ec0f7925fc0539b8a4b6a16da7aab4b7a4"
+      "sha256": "877c2c910d3b6b4bad053ef3d7cd3cae0a1a4c7884358ac8749dd4034edddbaf"
     },
     {
       "path": "day-7.html",
       "bytes": 2776,
-      "sha256": "b5495de597ed7a634c16d23e972b21ec0f7925fc0539b8a4b6a16da7aab4b7a4"
+      "sha256": "877c2c910d3b6b4bad053ef3d7cd3cae0a1a4c7884358ac8749dd4034edddbaf"
     },
     {
       "path": "day-8.html",
       "bytes": 2776,
-      "sha256": "b5495de597ed7a634c16d23e972b21ec0f7925fc0539b8a4b6a16da7aab4b7a4"
+      "sha256": "877c2c910d3b6b4bad053ef3d7cd3cae0a1a4c7884358ac8749dd4034edddbaf"
     },
     {
       "path": "day-9.html",
       "bytes": 2776,
-      "sha256": "b5495de597ed7a634c16d23e972b21ec0f7925fc0539b8a4b6a16da7aab4b7a4"
+      "sha256": "877c2c910d3b6b4bad053ef3d7cd3cae0a1a4c7884358ac8749dd4034edddbaf"
     },
     {
       "path": "external-acquisition-manifest.json",
@@ -619,7 +619,7 @@
     {
       "path": "index.html",
       "bytes": 2776,
-      "sha256": "b5495de597ed7a634c16d23e972b21ec0f7925fc0539b8a4b6a16da7aab4b7a4"
+      "sha256": "877c2c910d3b6b4bad053ef3d7cd3cae0a1a4c7884358ac8749dd4034edddbaf"
     },
     {
       "path": "lofoten-15-day-mobile-guide.pdf",
@@ -653,8 +653,8 @@
     },
     {
       "path": "poi-data.js",
-      "bytes": 34359,
-      "sha256": "d95736d61ea7dcb688727f0383da87c47bed45237b0a68e3045f91ba9cc716e0"
+      "bytes": 34492,
+      "sha256": "c73f8b915116409f0dd948ae48171f53a1231924fece37c516d1616473f2ed66"
     },
     {
       "path": "reality-archive.js",
@@ -663,8 +663,8 @@
     },
     {
       "path": "release-manifest.json",
-      "bytes": 39930,
-      "sha256": "be686c15cf1aef9f495ad8dfdf6f41364031237a7173418024084ac1b31ff47e"
+      "bytes": 39931,
+      "sha256": "b4e7bbe0002d8e4b0ef09976c5dcc26bb619a4685a0ec254fb808865b56f7f1e"
     },
     {
       "path": "styles.css",
@@ -673,8 +673,8 @@
     },
     {
       "path": "sw.js",
-      "bytes": 4479,
-      "sha256": "d3353ea29d5a822335812ff66306aba01bed08d0939f2ac8a3549096362fe800"
+      "bytes": 4759,
+      "sha256": "7a5ba092bd4c7503e7ffe755eebe2d9241b092422c5788f0801342b19197d0f7"
     },
     {
       "path": "validation-data.js",
